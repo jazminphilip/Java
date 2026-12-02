@@ -36,6 +36,7 @@ public class Particle
 	private double mass = 10;
 	private int radius = 10;
 	private Viewer viewer;
+	private double dt = .15;
 	
 	public Particle(Viewer viewer) {
 		this.viewer = viewer;
@@ -80,6 +81,7 @@ public class Particle
 	public void setUpdateable(boolean i) {
 		this.updateable = i;
 	}
+	
 	//GETTER METHODS
 	public VectorObject getPosition() {
 		return position;
@@ -140,16 +142,16 @@ public class Particle
 		
 		//RIGHT SIDE then LEFT SIDE
 		//if the particle is moving rightwards, then it goes left when collides (positive x to negative x velocity)
-		if(this.getPosition().getx() > viewer.getWidth() - 4 * this.getRadius() && this.getVelocity().getx() > 0 || 
-				this.getPosition().getx() < 0 && this.getVelocity().getx() < 0) {
+		if(this.getPosition().getx() >= viewer.getWidth() - 4 * this.getRadius() && this.getVelocity().getx() >= 0 || 
+				this.getPosition().getx() <= 0 && this.getVelocity().getx() <= 0) {
 			this.setVelocity(this.getVelocity().getx() * - 1, this.getVelocity().gety());
 		}
 		
 		
 			
 		//BOTTOM then TOP
-		if(this.getPosition().gety() > viewer.getHeight() - 6 * this.getRadius() && this.getVelocity().gety() > 0 || 
-				this.getPosition().gety() < 0 && this.getVelocity().gety() < 0) {
+		if(this.getPosition().gety() >= viewer.getHeight() - 6 * this.getRadius() && this.getVelocity().gety() >= 0 || 
+				this.getPosition().gety() <= 0 && this.getVelocity().gety() <= 0) {
 			this.setVelocity(this.getVelocity().getx(), this.getVelocity().gety() * -1);
 		}
 		
@@ -159,6 +161,65 @@ public class Particle
 		}
 	}
 	
+	public void updateNew() {
+
+		double Vx = this.getVelocity().getx();
+		double Vy = this.getVelocity().gety();
+		
+		double Ax = this.getAcceleration().getx();
+		double Ay = this.getAcceleration().gety();
+		
+		int height = viewer.getHeight();
+		int width = viewer.getWidth();
+		int radius = this.getRadius();
+		
+		if(this.updateable == true) {
+			Vx = Vx + Ax * dt;
+			Vy = Vy + Ay * dt;
+		
+		double Sx = this.getPosition().getx() + Vx;
+		double Sy = this.getPosition().gety() + Vy;
+			
+		//RIGHT
+			double right = width - 4 * radius;
+			if(Sx >= right && Vx > 0) {
+				double nextDistance = Sx - width + 4 * radius;
+			
+				Vx = Vx * -1;
+				Sx = right - nextDistance;
+			}
+		
+		//LEFT
+			double left = 0;
+			if(Sx <= left && Vx < 0) {
+				double nextDistance = Sx * -1; //strictly to left (is negative)
+				Vx = Vx * -1;
+				Sx = left + nextDistance;
+			}
+
+		
+		//DOWN
+			double down = height - 6 * radius;
+			if(Sy >= down && Vy > 0) {
+				double nextDistance = Sy - down;
+				Vy = Vy * -1;
+				Sy = down - nextDistance;
+			}
+		
+		
+		//UP
+			double up = 0;
+			if(Sy <= up && Vy < 0) {
+				double nextDistance = up - Sy;
+				Vy = Vy * -1;
+				Sy = up + nextDistance;
+			}
+		
+			this.setPosition(Sx, Sy);
+			this.setVelocity(Vx,Vy);
+		}
+		
+	}
 	@Override
 	public String toString() {
 		String output = "Position : " + position.toString();

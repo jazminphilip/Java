@@ -34,21 +34,6 @@ import javax.swing.Timer;
  */
 public class Model implements ActionListener //TIMER LISTENER
 {
-	Timer timer;
-	ArrayList<Particle> list = new ArrayList<>(); //to number and write to file later
-	
-	Viewer viewer;
-	
-	public Model() {
-		this.viewer = new Viewer(list);
-		viewer.setList(list);
-		timer = new Timer(15, this); //i should move this to the model class
-		timer.start();
-		
-		TestScenarios.Random(this, viewer, 2);
-		
-		//OHHHH MY GOD IT WORKS!!!!!
-	}
 	
 	public void addParticle(Particle particle) {
 		list.add(particle);
@@ -57,9 +42,9 @@ public class Model implements ActionListener //TIMER LISTENER
 	public ArrayList<Particle> getList() {
 		return list;
 	}
-	
 
-	public void update(ArrayList<Particle> list) {
+	//ACCERLERATION FOR PAIRWISE FORCE
+	public void updateAccel(ArrayList<Particle> list) {
 		for(Particle p1 : list) {
 			for(Particle p2 : list) {
 				if(p1 != p2) {
@@ -72,20 +57,43 @@ public class Model implements ActionListener //TIMER LISTENER
 			System.out.println(p1);
 		}
 		
-		for(Particle p : list) {
-			p.updateState();
-		}
-		
 		//USE A NESTED ENHANCED FOR LOOP TO CHECK IF THERE IS A COLLISION??????? 
 		//theres a ray that hits each circles center with one another and then check the singular point for radius to see if that x position is the same
 		//then change position by velocity and all :))
+	}
+	
+	
+	
+	public void updateState(ArrayList<Particle> list) {
+		for(Particle p : list) {
+			p.updateNew();
+		}
+	}
+	
+	private Timer timer;
+	ArrayList<Particle> list = new ArrayList<>(); //to number and write to file later
+	
+	private Viewer viewer;
+	
+	public Model() {
+		this.viewer = new Viewer(list);
+		viewer.setList(list);
+		
+		int time = 15; //number of frames per second
+		timer = new Timer(time, this); //i should move this to the model class
+		timer.start();
+		
+		TestScenarios.move(this, viewer, 3, 1, 1);
+		
+		//OHHHH MY GOD IT WORKS!!!!!
 	}
 	
 	@Override
 	public void actionPerformed(ActionEvent e)
 	{
 		// For every particle, can collide with edges of box
-		update(list);
+		// updateAccel(list);
+		updateState(list);
 		
 		viewer.repaint(); 
 	}

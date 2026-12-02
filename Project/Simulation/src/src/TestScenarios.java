@@ -63,6 +63,43 @@ public class TestScenarios
 		}
 	}
 	
+	public static void Dead(Model model, Viewer viewer, int n) {
+		Random seed = new Random();
+		for(int i = 0; i < n; i++) {
+			Particle test = new Particle(viewer);
+			
+			double x = seed.nextDouble(10);
+			double y = seed.nextDouble(10);
+			test.setVelocity(0, 0);
+			
+			x = seed.nextDouble(50) - 25;
+			y = seed.nextDouble(50) - 25;
+			
+			test.setPosition(viewer.getWidth() / 2 + x, viewer.getHeight() / 2 + y);
+			model.addParticle(test);
+			test.setAcceleration(0,1);
+		}
+	}
+	
+	public static void move(Model model, Viewer viewer, int n, double x1, double y1) {
+		Random seed = new Random();
+		for(int i = 0; i < n; i++) {
+			Particle test = new Particle(viewer);
+			
+			double x = seed.nextDouble(10);
+			double y = seed.nextDouble(10);
+			test.setVelocity(0, 0);
+			
+			x = seed.nextDouble(50) - 25;
+			y = seed.nextDouble(50) - 25;
+			
+			test.setPosition(viewer.getWidth() / 2 + x, viewer.getHeight() / 2 + y);
+			model.addParticle(test);
+			test.setVelocity(x1,y1);
+			test.setAcceleration(0,0);
+		}
+	}
+	
 	public static void center(Model model, Viewer viewer) {
 		Particle test = new Particle(viewer);
 		test.setPosition(viewer.getWidth()/2, viewer.getHeight()/2);
