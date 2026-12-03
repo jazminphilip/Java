@@ -27,8 +27,10 @@ import java.util.LinkedList;
 
 import javax.swing.*;
 
-import java.util.Random;
+import src.Buttons.SaveButton;
 
+import src.Buttons.*; //oohhh my god
+import src.Listeners.*;
 
 /**
  * Purpose: The reponsibility of Viewer is ...
@@ -40,26 +42,64 @@ public class Viewer extends JFrame
 {
 	ArrayList<Particle> list;
 	
-	public Viewer(ArrayList<Particle> list) {
+	PauseButton pauseButton;
+	SaveButton saveButton;
+	LoadButton loadButton;
+	
+	Clock clock;
+	
+	
+	public Viewer(ArrayList<Particle> list, Clock clock) {
 		this.list = list;
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		setTitle("box");
 		Dimension minSize = new Dimension(500,300);					
 		setMinimumSize(minSize);
 		
-		this.setContentPane(new Panel(list));
-		this.setVisible(true);
+		this.clock = clock;
+		
+		Panel particlePanel = new Panel(list);
 
+		Dimension buttonSize = new Dimension(75,25);		
+		
+		
+		pauseButton = new PauseButton("Pause", new PauseListener(clock));
+		
+		
+		
+		
+	    saveButton = new SaveButton(" Save ");
+	    saveButton.addActionListener(new SaveListener());
+	    
+	    
+	    loadButton = new LoadButton(" Load ", new LoadListener());
+	    
+	    
+	    
+	    
+	    
+	    
+	    JPanel buttonPanel = new JPanel();
+	    buttonPanel.setLayout(new BoxLayout(buttonPanel, BoxLayout.Y_AXIS));
+	    buttonPanel.setOpaque(false);
+	    
+	    buttonPanel.add(saveButton);
+	    buttonPanel.add(pauseButton);
+	    buttonPanel.add(loadButton);
+	   
+	    particlePanel.setLayout(new BorderLayout());
+	    particlePanel.add(buttonPanel, BorderLayout.EAST);
+
+	    add(particlePanel, BorderLayout.CENTER);
+	    
+	    setVisible(true);
 	}
+	
 	
 	public void setList(ArrayList<Particle> list) {
 		this.list = list;
 	}
 	
-	public static void main(String[] args)
-	{
-		new Model();
-	}
 
 
 }

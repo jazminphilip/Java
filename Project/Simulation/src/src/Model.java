@@ -71,16 +71,31 @@ public class Model implements ActionListener //TIMER LISTENER
 	}
 	
 	private Timer timer;
+	private boolean isPaused = false;
+	
+	public void togglePaused() {
+		if(isPaused == true) {
+			isPaused = false;
+		}
+		else {
+			isPaused = true;
+		}
+	}
+	
 	ArrayList<Particle> list = new ArrayList<>(); //to number and write to file later
 	
 	private Viewer viewer;
 	
+	public Timer getTimer() {
+		return timer;
+	}
+	
 	public Model() {
-		this.viewer = new Viewer(list);
+		int time = 15; //number of frames per second
+		timer = new Clock(time, this); //i should move this to the model class? no to the pause timer play class thing
+		this.viewer = new Viewer(list, (Clock) timer);
 		viewer.setList(list);
 		
-		int time = 15; //number of frames per second
-		timer = new Timer(time, this); //i should move this to the model class
 		timer.start();
 		
 		TestScenarios.move(this, viewer, 3, 1, 1);
@@ -93,9 +108,16 @@ public class Model implements ActionListener //TIMER LISTENER
 	{
 		// For every particle, can collide with edges of box
 		// updateAccel(list);
-		updateState(list);
+		if(((Clock) timer).isPaused() == false) {
+			updateState(list);
+		}
 		
 		viewer.repaint(); 
+	}
+	
+	public static void main(String[] args)
+	{
+		new Model();
 	}
 	
 }
