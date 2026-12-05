@@ -31,7 +31,7 @@ public class Clock extends Timer
 {
 	private Model model;
 	
-	private boolean isPaused = false;
+	private boolean isPaused = true;
 	
 	public Clock(int fps, Model model) {
 		super(fps, model);

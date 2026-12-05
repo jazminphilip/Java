@@ -31,7 +31,7 @@ public class Particle
 	private VectorObject acceleration;
 	private boolean updateable = true;
 	
-	static final double gravitationalConstant = 1000;
+	static final double gravitationalConstant = .1;
 	
 	private double mass = 10;
 	private int radius = 10;
@@ -111,16 +111,9 @@ public class Particle
 		
 		direction = direction.getUnit();
 		
-		double magnitude = p1.getMass() * p2.getMass() * gravitationalConstant / (r * r);
+		double magnitude = p1.getMass() * p2.getMass() * gravitationalConstant / (r * (r + 1));
 		
 		return direction.getUnit().scale(magnitude);
-	}
-	
-	public static double getForceMagnitude(Particle p1, Particle p2) {
-		double output  = p1.getMass() * p2.getMass();
-		output *= gravitationalConstant;
-		output /= (getDistanceVector(p1,p2).getMagnitude());
-		return output;
 	}
 	
 	//
@@ -128,14 +121,13 @@ public class Particle
 		VectorObject v1 = new VectorObject(p1.getPosition());
 		VectorObject v2 = new VectorObject(p2.getPosition()); 
 		
-		v1.scale(-1);
 		
-		VectorObject output = VectorObject.add(v1, v2);
+		VectorObject output = VectorObject.add(v1.scale(-1), v2);
 		
 		return output;
 	}
 	
-	//UPDATE STATES
+	//UPDATE STATES OLD
 	public void updateState() {
 		//UPDATE ACCELERATION LATER
 		//WALL COLLISION UPDATE
@@ -177,8 +169,8 @@ public class Particle
 			Vx = Vx + Ax * dt;
 			Vy = Vy + Ay * dt;
 		
-		double Sx = this.getPosition().getx() + Vx;
-		double Sy = this.getPosition().gety() + Vy;
+		double Sx = this.getPosition().getx() + Vx * dt;
+		double Sy = this.getPosition().gety() + Vy * dt;
 			
 		//RIGHT
 			double right = width - 4 * radius;

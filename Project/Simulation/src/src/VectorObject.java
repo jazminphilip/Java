@@ -96,9 +96,11 @@ public class VectorObject
 	}
 	
 	public VectorObject scale(double constant) {
-		this.setx(this.getx() * constant);
-		this.setx(this.gety() * constant);
-		return this;
+		VectorObject output = new VectorObject();
+		output.setx(this.getx() * constant);
+		output.sety(this.gety() * constant);
+		
+		return output;
 	}
 	
 	public void add(VectorObject p) {

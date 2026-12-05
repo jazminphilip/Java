@@ -46,11 +46,12 @@ public class Model implements ActionListener //TIMER LISTENER
 	//ACCERLERATION FOR PAIRWISE FORCE
 	public void updateAccel(ArrayList<Particle> list) {
 		for(Particle p1 : list) {
+			p1.setAcceleration(new VectorObject());
 			for(Particle p2 : list) {
 				if(p1 != p2) {
 					
-					VectorObject force = Particle.getForce(p1,p2); //WHY IS THIS A PROBLEM!??!?!?!
-					p1.setAcceleration(force);
+					VectorObject force = Particle.getForce(p1,p2); //WHY IS THIS A PROBLEM!??!?!?! ohhhhh i forget to divide by mass
+					p1.setAcceleration(VectorObject.add(p1.getAcceleration(),force.scale(1/p1.getMass())));
 					
 				}
 			}
@@ -98,7 +99,12 @@ public class Model implements ActionListener //TIMER LISTENER
 		
 		timer.start();
 		
-		TestScenarios.move(this, viewer, 3, 1, 1);
+		
+		//TestScenarios.move(this, viewer, 1000, 0, 1);
+		
+		TestScenarios.center(this, viewer, 300, 500, 100000);
+		TestScenarios.center(this, viewer, 900, 600, 100000);
+		TestScenarios.center(this, viewer, 600, 800, 100000);
 		
 		//OHHHH MY GOD IT WORKS!!!!!
 	}
@@ -107,8 +113,8 @@ public class Model implements ActionListener //TIMER LISTENER
 	public void actionPerformed(ActionEvent e)
 	{
 		// For every particle, can collide with edges of box
-		// updateAccel(list);
 		if(((Clock) timer).isPaused() == false) {
+			updateAccel(list);
 			updateState(list);
 		}
 		

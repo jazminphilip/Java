@@ -60,7 +60,7 @@ public class Viewer extends JFrame
 		
 		Panel particlePanel = new Panel(list);
 
-		Dimension buttonSize = new Dimension(75,25);		
+		// Dimension buttonSize = new Dimension(75,25);		
 		
 		
 		pauseButton = new PauseButton("Pause", new PauseListener(clock));

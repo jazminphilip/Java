@@ -100,10 +100,11 @@ public class TestScenarios
 		}
 	}
 	
-	public static void center(Model model, Viewer viewer) {
+	public static void center(Model model, Viewer viewer, int x, int y, int mass) {
 		Particle test = new Particle(viewer);
-		test.setPosition(viewer.getWidth()/2, viewer.getHeight()/2);
-		test.setUpdateable(false);
+		test.setPosition(x, y);
+		//test.setUpdateable(false);
+		test.setMass(mass);
 		model.addParticle(test);
 		}
 	}
