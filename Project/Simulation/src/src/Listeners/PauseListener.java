@@ -35,7 +35,7 @@ import src.Clock;
 public class PauseListener implements ActionListener
 {
 	private JButton button;
-	private Clock clock;
+	private final Clock clock;
 	
 	public PauseListener(Clock clock) {
 		this.clock = clock;

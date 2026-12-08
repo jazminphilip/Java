@@ -30,12 +30,14 @@ import javax.swing.Timer;
 public class Clock extends Timer
 {
 	private Model model;
+	private int fps;
 	
 	private boolean isPaused = true;
 	
 	public Clock(int fps, Model model) {
 		super(fps, model);
 		this.model = model;
+		this.fps = fps;
 	}
 	
 	public void toggleState() {
@@ -49,5 +51,13 @@ public class Clock extends Timer
 	
 	public boolean isPaused() {
 		return isPaused;
+	}
+	
+	public int getFPS() {
+		return fps;
+	}
+	
+	public void pause() {
+		this.stop();
 	}
 }

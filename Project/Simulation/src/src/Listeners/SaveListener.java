@@ -21,6 +21,13 @@ package src.Listeners;
 
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
+import java.io.File;
+import java.io.FileWriter;
+import java.io.PrintWriter;
+import java.util.ArrayList;
+
+import src.Clock;
+import src.Particle;
 
 /**
  * Purpose: The reponsibility of SaveListener is ...
@@ -31,10 +38,54 @@ import java.awt.event.ActionListener;
 public class SaveListener implements ActionListener
 {
 	
+	private final ArrayList<Particle> list;
+	private final Clock clock;
+	
+	
+	public SaveListener(ArrayList<Particle> list, Clock clock) {
+		this.list = list;
+		this.clock = clock;
+	}
+	
+	public void save() {
+		
+		File file = new File("src//src//Scenarios", "3-body.txt"); //relative directory
+		PrintWriter writer = null;
+		
+		try {
+			writer = new PrintWriter(new FileWriter(file, false));
+			
+			file.createNewFile();
+			
+			String input = "";
+			
+			for(int i = 0; i < list.size(); i++) {
+				input += "Particle " + (i + 1) + "\n";
+				input += list.get(i) + "\n\n";			
+			}
+			
+			writer.println(input);
+			
+			System.out.println("saved");
+		}
+		catch(Exception e) {
+			e.printStackTrace();
+			System.err.println("Cannot save");
+			
+		}
+		
+		finally {
+			if(writer != null) {
+				writer.close();
+			}
+		}
+	}
+
 	@Override
 	public void actionPerformed(ActionEvent e)
 	{
-		System.out.println("Save");
+		save();
+		System.out.println("yose");
 		
 	}
 	

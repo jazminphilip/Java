@@ -26,6 +26,10 @@ import java.util.Random;
 
 import javax.swing.Timer;
 
+import src.Calculators.AccelerationCalculator;
+import src.Calculators.CollisionCalculator;
+import src.Calculators.ListCalculator;
+
 /**
  * Purpose: The reponsibility of Model is ...
  *
@@ -33,46 +37,18 @@ import javax.swing.Timer;
  * Model is ...
  */
 public class Model implements ActionListener //TIMER LISTENER
-{
-	
-	public void addParticle(Particle particle) {
-		list.add(particle);
-	}
-	
+{	
 	public ArrayList<Particle> getList() {
 		return list;
 	}
-
-	//ACCERLERATION FOR PAIRWISE FORCE
-	public void updateAccel(ArrayList<Particle> list) {
-		for(Particle p1 : list) {
-			p1.setAcceleration(new VectorObject());
-			for(Particle p2 : list) {
-				if(p1 != p2) {
-					
-					VectorObject force = Particle.getForce(p1,p2); //WHY IS THIS A PROBLEM!??!?!?! ohhhhh i forget to divide by mass
-					p1.setAcceleration(VectorObject.add(p1.getAcceleration(),force.scale(1/p1.getMass())));
-					
-				}
-			}
-			System.out.println(p1);
-		}
-		
-		//USE A NESTED ENHANCED FOR LOOP TO CHECK IF THERE IS A COLLISION??????? 
-		//theres a ray that hits each circles center with one another and then check the singular point for radius to see if that x position is the same
-		//then change position by velocity and all :))
-	}
 	
-	
-	
-	public void updateState(ArrayList<Particle> list) {
-		for(Particle p : list) {
-			p.updateNew();
+	public void updateState() {
+		if(((Clock) clock).isPaused() == false) {
+			accelerationCalculator.update();
+			collisionCalculator.update();
+			viewer.repaint();
 		}
 	}
-	
-	private Timer timer;
-	private boolean isPaused = false;
 	
 	public void togglePaused() {
 		if(isPaused == true) {
@@ -81,44 +57,40 @@ public class Model implements ActionListener //TIMER LISTENER
 		else {
 			isPaused = true;
 		}
-	}
-	
-	ArrayList<Particle> list = new ArrayList<>(); //to number and write to file later
+	} 
 	
 	private Viewer viewer;
 	
-	public Timer getTimer() {
-		return timer;
-	}
-	
 	public Model() {
 		int time = 15; //number of frames per second
-		timer = new Clock(time, this); //i should move this to the model class? no to the pause timer play class thing
-		this.viewer = new Viewer(list, (Clock) timer);
+		clock = new Clock(time, this); //i should move this to the model class? no to the pause timer play class thing
+		this.viewer = new Viewer(list, (Clock) clock);
 		viewer.setList(list);
 		
-		timer.start();
+		clock.start();
 		
+		accelerationCalculator = new AccelerationCalculator(list);
+		collisionCalculator = new CollisionCalculator(list, (Clock) clock, viewer);
+		listCalculator = new ListCalculator(list);
 		
-		//TestScenarios.move(this, viewer, 1000, 0, 1);
-		
-		TestScenarios.center(this, viewer, 300, 500, 100000);
-		TestScenarios.center(this, viewer, 900, 600, 100000);
-		TestScenarios.center(this, viewer, 600, 800, 100000);
+		listCalculator.center(this, viewer, 500, 500, 300);
+		listCalculator.center(this, viewer, 900, 600, 100);
+		listCalculator.center(this, viewer, 600, 800, 100);
 		
 		//OHHHH MY GOD IT WORKS!!!!!
 	}
 	
+	ArrayList<Particle> list = new ArrayList<>();
+	ListCalculator listCalculator;
+	AccelerationCalculator accelerationCalculator;
+	CollisionCalculator collisionCalculator;
+	private Timer clock;
+	private boolean isPaused = false;
+	
 	@Override
 	public void actionPerformed(ActionEvent e)
 	{
-		// For every particle, can collide with edges of box
-		if(((Clock) timer).isPaused() == false) {
-			updateAccel(list);
-			updateState(list);
-		}
-		
-		viewer.repaint(); 
+		updateState(); 
 	}
 	
 	public static void main(String[] args)

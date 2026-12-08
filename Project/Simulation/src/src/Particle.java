@@ -31,8 +31,6 @@ public class Particle
 	private VectorObject acceleration;
 	private boolean updateable = true;
 	
-	static final double gravitationalConstant = .1;
-	
 	private double mass = 10;
 	private int radius = 10;
 	private Viewer viewer;
@@ -103,54 +101,8 @@ public class Particle
 		return mass;
 	}
 	
-	public static VectorObject getForce(Particle p1, Particle p2) {
-		
-		VectorObject direction = new VectorObject(Particle.getDistanceVector(p1, p2));
-		
-		double r = direction.getMagnitude();
-		
-		direction = direction.getUnit();
-		
-		double magnitude = p1.getMass() * p2.getMass() * gravitationalConstant / (r * (r + 1));
-		
-		return direction.getUnit().scale(magnitude);
-	}
-	
-	//
-	public static VectorObject getDistanceVector(Particle p1, Particle p2) {
-		VectorObject v1 = new VectorObject(p1.getPosition());
-		VectorObject v2 = new VectorObject(p2.getPosition()); 
-		
-		
-		VectorObject output = VectorObject.add(v1.scale(-1), v2);
-		
-		return output;
-	}
-	
-	//UPDATE STATES OLD
-	public void updateState() {
-		//UPDATE ACCELERATION LATER
-		//WALL COLLISION UPDATE
-		
-		//RIGHT SIDE then LEFT SIDE
-		//if the particle is moving rightwards, then it goes left when collides (positive x to negative x velocity)
-		if(this.getPosition().getx() >= viewer.getWidth() - 4 * this.getRadius() && this.getVelocity().getx() >= 0 || 
-				this.getPosition().getx() <= 0 && this.getVelocity().getx() <= 0) {
-			this.setVelocity(this.getVelocity().getx() * - 1, this.getVelocity().gety());
-		}
-		
-		
-			
-		//BOTTOM then TOP
-		if(this.getPosition().gety() >= viewer.getHeight() - 6 * this.getRadius() && this.getVelocity().gety() >= 0 || 
-				this.getPosition().gety() <= 0 && this.getVelocity().gety() <= 0) {
-			this.setVelocity(this.getVelocity().getx(), this.getVelocity().gety() * -1);
-		}
-		
-		if(this.updateable == true) {
-			velocity.add(acceleration);
-			position.add(velocity);	
-		}
+	public boolean isUpdatable() {
+		return updateable;
 	}
 	
 	public void updateNew() {
@@ -216,7 +168,6 @@ public class Particle
 	public String toString() {
 		String output = "Position : " + position.toString();
 		   output += "\nVelocity: " + velocity.toString();
-		   output += "\nAcceleration: " + acceleration.toString();
 		
 		return output;
 	}

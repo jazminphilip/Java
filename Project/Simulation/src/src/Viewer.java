@@ -69,7 +69,7 @@ public class Viewer extends JFrame
 		
 		
 	    saveButton = new SaveButton(" Save ");
-	    saveButton.addActionListener(new SaveListener());
+	    saveButton.addActionListener(new SaveListener(list, clock));
 	    
 	    
 	    loadButton = new LoadButton(" Load ", new LoadListener());
