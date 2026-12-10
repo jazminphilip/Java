@@ -166,7 +166,7 @@ public class Particle
 	}
 	@Override
 	public String toString() {
-		String output = "Position : " + position.toString();
+		String output = "Position: " + position.toString();
 		   output += "\nVelocity: " + velocity.toString();
 		
 		return output;

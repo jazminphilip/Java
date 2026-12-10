@@ -47,7 +47,7 @@ public class SaveListener implements ActionListener
 	
 	public void save() {
 		
-		File file = new File("src//src//Scenarios", "3-body.txt"); //relative directory
+		File file = new File("src//src//Scenarios", "scenario" + ".txt"); //relative directory
 		PrintWriter writer = null;
 		
 		try {
@@ -83,7 +83,7 @@ public class SaveListener implements ActionListener
 	public void actionPerformed(ActionEvent e)
 	{
 		save();
-		System.out.println("yose");
+		System.out.println("yo");
 		
 	}
 	

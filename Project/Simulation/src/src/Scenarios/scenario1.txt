@@ -1,9 +1,0 @@
-Position : <500.0, 500.0>
-Velocity: <0.0, 0.0>
-Acceleration: <0.0, 0.0>
-Position : <900.0, 600.0>
-Velocity: <0.0, 0.0>
-Acceleration: <0.0, 0.0>
-Position : <600.0, 800.0>
-Velocity: <0.0, 0.0>
-Acceleration: <0.0, 0.0>

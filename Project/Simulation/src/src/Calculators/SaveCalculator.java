@@ -44,7 +44,7 @@ public class SaveCalculator
 	public void save() {
 		clock.pause();
 		
-		File file = new File("src/Scenarios/scenario1.txt");
+		File file = new File("src/Scenarios/scenario.txt");
 		
 		try {
 			file.createNewFile();

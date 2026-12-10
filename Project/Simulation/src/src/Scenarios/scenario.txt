@@ -1,0 +1,757 @@
+Particle 1
+Position: 224.0 103.0
+Velocity: 0.0 0.0
+
+Particle 2
+Position: 255.0 87.0
+Velocity: 0.0 0.0
+
+Particle 3
+Position: 250.0 162.0
+Velocity: 0.0 0.0
+
+Particle 4
+Position: 164.0 69.0
+Velocity: 0.0 0.0
+
+Particle 5
+Position: 347.0 109.0
+Velocity: 0.0 0.0
+
+Particle 6
+Position: 218.0 256.0
+Velocity: 0.0 0.0
+
+Particle 7
+Position: 118.0 135.0
+Velocity: 0.0 0.0
+
+Particle 8
+Position: 281.0 39.0
+Velocity: 0.0 0.0
+
+Particle 9
+Position: 298.0 147.0
+Velocity: 0.0 0.0
+
+Particle 10
+Position: 188.0 212.0
+Velocity: 0.0 0.0
+
+Particle 11
+Position: 152.0 143.0
+Velocity: 0.0 0.0
+
+Particle 12
+Position: 211.0 158.0
+Velocity: 0.0 0.0
+
+Particle 13
+Position: 179.0 228.0
+Velocity: 0.0 0.0
+
+Particle 14
+Position: 195.0 175.0
+Velocity: 0.0 0.0
+
+Particle 15
+Position: 311.0 248.0
+Velocity: 0.0 0.0
+
+Particle 16
+Position: 380.0 215.0
+Velocity: 0.0 0.0
+
+Particle 17
+Position: 326.0 98.0
+Velocity: 0.0 0.0
+
+Particle 18
+Position: 209.0 45.0
+Velocity: 0.0 0.0
+
+Particle 19
+Position: 109.0 166.0
+Velocity: 0.0 0.0
+
+Particle 20
+Position: 192.0 242.0
+Velocity: 0.0 0.0
+
+Particle 21
+Position: 332.0 196.0
+Velocity: 0.0 0.0
+
+Particle 22
+Position: 312.0 79.0
+Velocity: 0.0 0.0
+
+Particle 23
+Position: 197.0 56.0
+Velocity: 0.0 0.0
+
+Particle 24
+Position: 107.0 127.0
+Velocity: 0.0 0.0
+
+Particle 25
+Position: 172.0 211.0
+Velocity: 0.0 0.0
+
+Particle 26
+Position: 270.0 195.0
+Velocity: 0.0 0.0
+
+Particle 27
+Position: 292.0 103.0
+Velocity: 0.0 0.0
+
+Particle 28
+Position: 177.0 47.0
+Velocity: 0.0 0.0
+
+Particle 29
+Position: 122.0 139.0
+Velocity: 0.0 0.0
+
+Particle 30
+Position: 195.0 213.0
+Velocity: 0.0 0.0
+
+Particle 31
+Position: 352.0 177.0
+Velocity: 0.0 0.0
+
+Particle 32
+Position: 347.0 81.0
+Velocity: 0.0 0.0
+
+Particle 33
+Position: 182.0 41.0
+Velocity: 0.0 0.0
+
+Particle 34
+Position: 124.0 108.0
+Velocity: 0.0 0.0
+
+Particle 35
+Position: 182.0 194.0
+Velocity: 0.0 0.0
+
+Particle 36
+Position: 267.0 211.0
+Velocity: 0.0 0.0
+
+Particle 37
+Position: 314.0 134.0
+Velocity: 0.0 0.0
+
+Particle 38
+Position: 268.0 93.0
+Velocity: 0.0 0.0
+
+Particle 39
+Position: 192.0 109.0
+Velocity: 0.0 0.0
+
+Particle 40
+Position: 194.0 153.0
+Velocity: 0.0 0.0
+
+Particle 41
+Position: 273.0 217.0
+Velocity: 0.0 0.0
+
+Particle 42
+Position: 322.0 164.0
+Velocity: 0.0 0.0
+
+Particle 43
+Position: 281.0 136.0
+Velocity: 0.0 0.0
+
+Particle 44
+Position: 298.0 217.0
+Velocity: 0.0 0.0
+
+Particle 45
+Position: 236.0 242.0
+Velocity: 0.0 0.0
+
+Particle 46
+Position: 227.0 190.0
+Velocity: 0.0 0.0
+
+Particle 47
+Position: 262.0 129.0
+Velocity: 0.0 0.0
+
+Particle 48
+Position: 243.0 106.0
+Velocity: 0.0 0.0
+
+Particle 49
+Position: 177.0 106.0
+Velocity: 0.0 0.0
+
+Particle 50
+Position: 173.0 164.0
+Velocity: 0.0 0.0
+
+Particle 51
+Position: 158.0 194.0
+Velocity: 0.0 0.0
+
+Particle 52
+Position: 179.0 242.0
+Velocity: 0.0 0.0
+
+Particle 53
+Position: 222.0 255.0
+Velocity: 0.0 0.0
+
+Particle 54
+Position: 231.0 225.0
+Velocity: 0.0 0.0
+
+Particle 55
+Position: 255.0 196.0
+Velocity: 0.0 0.0
+
+Particle 56
+Position: 261.0 171.0
+Velocity: 0.0 0.0
+
+Particle 57
+Position: 240.0 150.0
+Velocity: 0.0 0.0
+
+Particle 58
+Position: 242.0 127.0
+Velocity: 0.0 0.0
+
+Particle 59
+Position: 194.0 134.0
+Velocity: 0.0 0.0
+
+Particle 60
+Position: 181.0 147.0
+Velocity: 0.0 0.0
+
+Particle 61
+Position: 157.0 171.0
+Velocity: 0.0 0.0
+
+Particle 62
+Position: 138.0 196.0
+Velocity: 0.0 0.0
+
+Particle 63
+Position: 148.0 240.0
+Velocity: 0.0 0.0
+
+Particle 64
+Position: 194.0 265.0
+Velocity: 0.0 0.0
+
+Particle 65
+Position: 250.0 279.0
+Velocity: 0.0 0.0
+
+Particle 66
+Position: 259.0 254.0
+Velocity: 0.0 0.0
+
+Particle 67
+Position: 248.0 234.0
+Velocity: 0.0 0.0
+
+Particle 68
+Position: 234.0 218.0
+Velocity: 0.0 0.0
+
+Particle 69
+Position: 210.0 236.0
+Velocity: 0.0 0.0
+
+Particle 70
+Position: 211.0 232.0
+Velocity: 0.0 0.0
+
+Particle 71
+Position: 224.0 198.0
+Velocity: 0.0 0.0
+
+Particle 72
+Position: 250.0 188.0
+Velocity: 0.0 0.0
+
+Particle 73
+Position: 287.0 179.0
+Velocity: 0.0 0.0
+
+Particle 74
+Position: 310.0 185.0
+Velocity: 0.0 0.0
+
+Particle 75
+Position: 334.0 221.0
+Velocity: 0.0 0.0
+
+Particle 76
+Position: 333.0 248.0
+Velocity: 0.0 0.0
+
+Particle 77
+Position: 301.0 251.0
+Velocity: 0.0 0.0
+
+Particle 78
+Position: 283.0 241.0
+Velocity: 0.0 0.0
+
+Particle 79
+Position: 259.0 214.0
+Velocity: 0.0 0.0
+
+Particle 80
+Position: 248.0 198.0
+Velocity: 0.0 0.0
+
+Particle 81
+Position: 233.0 176.0
+Velocity: 0.0 0.0
+
+Particle 82
+Position: 224.0 157.0
+Velocity: 0.0 0.0
+
+Particle 83
+Position: 219.0 143.0
+Velocity: 0.0 0.0
+
+Particle 84
+Position: 212.0 117.0
+Velocity: 0.0 0.0
+
+Particle 85
+Position: 204.0 92.0
+Velocity: 0.0 0.0
+
+Particle 86
+Position: 220.0 81.0
+Velocity: 0.0 0.0
+
+Particle 87
+Position: 257.0 92.0
+Velocity: 0.0 0.0
+
+Particle 88
+Position: 269.0 108.0
+Velocity: 0.0 0.0
+
+Particle 89
+Position: 319.0 132.0
+Velocity: 0.0 0.0
+
+Particle 90
+Position: 342.0 140.0
+Velocity: 0.0 0.0
+
+Particle 91
+Position: 358.0 181.0
+Velocity: 0.0 0.0
+
+Particle 92
+Position: 359.0 201.0
+Velocity: 0.0 0.0
+
+Particle 93
+Position: 362.0 222.0
+Velocity: 0.0 0.0
+
+Particle 94
+Position: 350.0 243.0
+Velocity: 0.0 0.0
+
+Particle 95
+Position: 329.0 242.0
+Velocity: 0.0 0.0
+
+Particle 96
+Position: 315.0 218.0
+Velocity: 0.0 0.0
+
+Particle 97
+Position: 297.0 190.0
+Velocity: 0.0 0.0
+
+Particle 98
+Position: 278.0 168.0
+Velocity: 0.0 0.0
+
+Particle 99
+Position: 254.0 150.0
+Velocity: 0.0 0.0
+
+Particle 100
+Position: 240.0 143.0
+Velocity: 0.0 0.0
+
+Particle 101
+Position: 221.0 138.0
+Velocity: 0.0 0.0
+
+Particle 102
+Position: 211.0 136.0
+Velocity: 0.0 0.0
+
+Particle 103
+Position: 184.0 130.0
+Velocity: 0.0 0.0
+
+Particle 104
+Position: 165.0 132.0
+Velocity: 0.0 0.0
+
+Particle 105
+Position: 153.0 156.0
+Velocity: 0.0 0.0
+
+Particle 106
+Position: 138.0 172.0
+Velocity: 0.0 0.0
+
+Particle 107
+Position: 130.0 198.0
+Velocity: 0.0 0.0
+
+Particle 108
+Position: 144.0 235.0
+Velocity: 0.0 0.0
+
+Particle 109
+Position: 213.0 210.0
+Velocity: 0.0 0.0
+
+Particle 110
+Position: 211.0 203.0
+Velocity: 0.0 0.0
+
+Particle 111
+Position: 214.0 198.0
+Velocity: 0.0 0.0
+
+Particle 112
+Position: 223.0 182.0
+Velocity: 0.0 0.0
+
+Particle 113
+Position: 211.0 175.0
+Velocity: 0.0 0.0
+
+Particle 114
+Position: 156.0 202.0
+Velocity: 0.0 0.0
+
+Particle 115
+Position: 147.0 170.0
+Velocity: 0.0 0.0
+
+Particle 116
+Position: 167.0 127.0
+Velocity: 0.0 0.0
+
+Particle 117
+Position: 236.0 101.0
+Velocity: 0.0 0.0
+
+Particle 118
+Position: 265.0 115.0
+Velocity: 0.0 0.0
+
+Particle 119
+Position: 305.0 138.0
+Velocity: 0.0 0.0
+
+Particle 120
+Position: 319.0 137.0
+Velocity: 0.0 0.0
+
+Particle 121
+Position: 305.0 123.0
+Velocity: 0.0 0.0
+
+Particle 122
+Position: 280.0 127.0
+Velocity: 0.0 0.0
+
+Particle 123
+Position: 274.0 120.0
+Velocity: 0.0 0.0
+
+Particle 124
+Position: 249.0 103.0
+Velocity: 0.0 0.0
+
+Particle 125
+Position: 219.0 98.0
+Velocity: 0.0 0.0
+
+Particle 126
+Position: 183.0 99.0
+Velocity: 0.0 0.0
+
+Particle 127
+Position: 154.0 120.0
+Velocity: 0.0 0.0
+
+Particle 128
+Position: 147.0 138.0
+Velocity: 0.0 0.0
+
+Particle 129
+Position: 142.0 156.0
+Velocity: 0.0 0.0
+
+Particle 130
+Position: 133.0 177.0
+Velocity: 0.0 0.0
+
+Particle 131
+Position: 160.0 221.0
+Velocity: 0.0 0.0
+
+Particle 132
+Position: 169.0 249.0
+Velocity: 0.0 0.0
+
+Particle 133
+Position: 178.0 268.0
+Velocity: 0.0 0.0
+
+Particle 134
+Position: 196.0 281.0
+Velocity: 0.0 0.0
+
+Particle 135
+Position: 243.0 283.0
+Velocity: 0.0 0.0
+
+Particle 136
+Position: 276.0 275.0
+Velocity: 0.0 0.0
+
+Particle 137
+Position: 307.0 275.0
+Velocity: 0.0 0.0
+
+Particle 138
+Position: 339.0 272.0
+Velocity: 0.0 0.0
+
+Particle 139
+Position: 378.0 239.0
+Velocity: 0.0 0.0
+
+Particle 140
+Position: 373.0 194.0
+Velocity: 0.0 0.0
+
+Particle 141
+Position: 343.0 178.0
+Velocity: 0.0 0.0
+
+Particle 142
+Position: 339.0 161.0
+Velocity: 0.0 0.0
+
+Particle 143
+Position: 343.0 153.0
+Velocity: 0.0 0.0
+
+Particle 144
+Position: 333.0 123.0
+Velocity: 0.0 0.0
+
+Particle 145
+Position: 316.0 106.0
+Velocity: 0.0 0.0
+
+Particle 146
+Position: 299.0 89.0
+Velocity: 0.0 0.0
+
+Particle 147
+Position: 275.0 81.0
+Velocity: 0.0 0.0
+
+Particle 148
+Position: 243.0 78.0
+Velocity: 0.0 0.0
+
+Particle 149
+Position: 211.0 84.0
+Velocity: 0.0 0.0
+
+Particle 150
+Position: 191.0 91.0
+Velocity: 0.0 0.0
+
+Particle 151
+Position: 167.0 100.0
+Velocity: 0.0 0.0
+
+Particle 152
+Position: 142.0 117.0
+Velocity: 0.0 0.0
+
+Particle 153
+Position: 125.0 135.0
+Velocity: 0.0 0.0
+
+Particle 154
+Position: 106.0 174.0
+Velocity: 0.0 0.0
+
+Particle 155
+Position: 102.0 216.0
+Velocity: 0.0 0.0
+
+Particle 156
+Position: 277.0 163.0
+Velocity: 0.0 0.0
+
+Particle 157
+Position: 316.0 176.0
+Velocity: 0.0 0.0
+
+Particle 158
+Position: 335.0 187.0
+Velocity: 0.0 0.0
+
+Particle 159
+Position: 353.0 211.0
+Velocity: 0.0 0.0
+
+Particle 160
+Position: 351.0 234.0
+Velocity: 0.0 0.0
+
+Particle 161
+Position: 317.0 232.0
+Velocity: 0.0 0.0
+
+Particle 162
+Position: 290.0 236.0
+Velocity: 0.0 0.0
+
+Particle 163
+Position: 277.0 245.0
+Velocity: 0.0 0.0
+
+Particle 164
+Position: 268.0 246.0
+Velocity: 0.0 0.0
+
+Particle 165
+Position: 241.0 259.0
+Velocity: 0.0 0.0
+
+Particle 166
+Position: 229.0 269.0
+Velocity: 0.0 0.0
+
+Particle 167
+Position: 221.0 273.0
+Velocity: 0.0 0.0
+
+Particle 168
+Position: 220.0 257.0
+Velocity: 0.0 0.0
+
+Particle 169
+Position: 253.0 245.0
+Velocity: 0.0 0.0
+
+Particle 170
+Position: 253.0 231.0
+Velocity: 0.0 0.0
+
+Particle 171
+Position: 246.0 216.0
+Velocity: 0.0 0.0
+
+Particle 172
+Position: 246.0 177.0
+Velocity: 0.0 0.0
+
+Particle 173
+Position: 221.0 172.0
+Velocity: 0.0 0.0
+
+Particle 174
+Position: 181.0 185.0
+Velocity: 0.0 0.0
+
+Particle 175
+Position: 181.0 190.0
+Velocity: 0.0 0.0
+
+Particle 176
+Position: 165.0 191.0
+Velocity: 0.0 0.0
+
+Particle 177
+Position: 145.0 189.0
+Velocity: 0.0 0.0
+
+Particle 178
+Position: 315.0 207.0
+Velocity: 0.0 0.0
+
+Particle 179
+Position: 296.0 202.0
+Velocity: 0.0 0.0
+
+Particle 180
+Position: 290.0 194.0
+Velocity: 0.0 0.0
+
+Particle 181
+Position: 289.0 179.0
+Velocity: 0.0 0.0
+
+Particle 182
+Position: 297.0 167.0
+Velocity: 0.0 0.0
+
+Particle 183
+Position: 288.0 158.0
+Velocity: 0.0 0.0
+
+Particle 184
+Position: 278.0 151.0
+Velocity: 0.0 0.0
+
+Particle 185
+Position: 262.0 143.0
+Velocity: 0.0 0.0
+
+Particle 186
+Position: 248.0 137.0
+Velocity: 0.0 0.0
+
+Particle 187
+Position: 233.0 131.0
+Velocity: 0.0 0.0
+
+Particle 188
+Position: 217.0 128.0
+Velocity: 0.0 0.0
+
+Particle 189
+Position: 196.0 122.0
+Velocity: 0.0 0.0
+
+

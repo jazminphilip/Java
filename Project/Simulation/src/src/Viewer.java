@@ -22,6 +22,7 @@ package src;
 import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
+import java.io.File;
 import java.util.ArrayList;
 import java.util.LinkedList;
 
@@ -84,7 +85,8 @@ public class Viewer extends JFrame
 	    saveButton = new SaveButton(" Save ");
 	    saveButton.addActionListener(new SaveListener(list));
 	    
-	    loadButton = new LoadButton(" Load ", new LoadListener(list));
+	    File file = new File("src//src//Scenarios", "scenario" + ".txt"); // change this later
+	    loadButton = new LoadButton(" Load ", new LoadListener(list, this, file));
 	    
 	    buttonPanel.setLayout(new BoxLayout(buttonPanel, BoxLayout.Y_AXIS));
 	    buttonPanel.setOpaque(false);
