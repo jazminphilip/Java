@@ -65,12 +65,8 @@ public class Viewer extends JFrame
 		
 		pauseButton = new PauseButton("Pause", new PauseListener(clock));
 		
-		
-		
-		
 	    saveButton = new SaveButton(" Save ");
-	    saveButton.addActionListener(new SaveListener(list, clock));
-	    
+	    saveButton.addActionListener(new SaveListener(list));
 	    
 	    loadButton = new LoadButton(" Load ", new LoadListener());
 	    

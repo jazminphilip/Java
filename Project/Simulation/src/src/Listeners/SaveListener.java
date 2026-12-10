@@ -39,12 +39,10 @@ public class SaveListener implements ActionListener
 {
 	
 	private final ArrayList<Particle> list;
-	private final Clock clock;
 	
 	
-	public SaveListener(ArrayList<Particle> list, Clock clock) {
+	public SaveListener(ArrayList<Particle> list) {
 		this.list = list;
-		this.clock = clock;
 	}
 	
 	public void save() {
