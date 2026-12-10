@@ -60,7 +60,7 @@ public class AccelerationCalculator
 		
 		direction = direction.getUnit();
 		
-		double magnitude = p1.getMass() * p2.getMass() * gravitationalConstant / (r * (r + 1));
+		double magnitude = p1.getMass() * p2.getMass() * gravitationalConstant / (r * (r + 10));
 		
 		return direction.getUnit().scale(magnitude);
 	}

@@ -45,12 +45,13 @@ public class Viewer extends JFrame
 	PauseButton pauseButton;
 	SaveButton saveButton;
 	LoadButton loadButton;
+	ClickListener clicker;
 	
-	Clock clock;
-	
+	Clock clock;	
 	
 	public Viewer(ArrayList<Particle> list, Clock clock) {
 		this.list = list;
+		
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		setTitle("box");
 		Dimension minSize = new Dimension(500,300);					
@@ -58,24 +59,33 @@ public class Viewer extends JFrame
 		
 		this.clock = clock;
 		
-		Panel particlePanel = new Panel(list);
-
-		// Dimension buttonSize = new Dimension(75,25);		
+		Panel particlePanel = new Panel(list); //this is what is shown	
+		
+		JFrame j = new JFrame("Mouse Listener");
+		    
+		j.setLayout(new BorderLayout());
+		    
+		JPanel mouse = new JPanel();
+		    
+		clicker = new ClickListener(list, this);
+		mouse.addMouseListener(clicker);
+		    
+		particlePanel.addMouseListener(clicker);
+		    
 		
 		
+		    
+		    
+		
+		JPanel buttonPanel = new JPanel();
+		    
 		pauseButton = new PauseButton("Pause", new PauseListener(clock));
 		
 	    saveButton = new SaveButton(" Save ");
 	    saveButton.addActionListener(new SaveListener(list));
 	    
-	    loadButton = new LoadButton(" Load ", new LoadListener());
+	    loadButton = new LoadButton(" Load ", new LoadListener(list));
 	    
-	    
-	    
-	    
-	    
-	    
-	    JPanel buttonPanel = new JPanel();
 	    buttonPanel.setLayout(new BoxLayout(buttonPanel, BoxLayout.Y_AXIS));
 	    buttonPanel.setOpaque(false);
 	    

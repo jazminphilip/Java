@@ -21,6 +21,9 @@ package src.Listeners;
 
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
+import java.util.ArrayList;
+
+import src.Particle;
 
 /**
  * Purpose: The reponsibility of LoadListener is ...
@@ -30,15 +33,18 @@ import java.awt.event.ActionListener;
  */
 public class LoadListener implements ActionListener
 {
-	public LoadListener() {
-		
+	
+	ArrayList<Particle> list;
+	
+	public LoadListener(ArrayList<Particle> list) {
+		this.list = list;
 	}
 
 	@Override
 	public void actionPerformed(ActionEvent e)
 	{
+		list.clear();
 		System.out.println("Load");
-		
 	}
 	
 	

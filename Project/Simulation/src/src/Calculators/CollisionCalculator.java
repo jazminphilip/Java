@@ -73,7 +73,7 @@ public class CollisionCalculator
 		double Sy = p.getPosition().gety() + Vy * dt;
 			
 		//RIGHT
-			double right = width - 4 * radius;
+			double right = width - 4 * radius - 1000;
 			if(Sx >= right && Vx > 0) {
 				double nextDistance = Sx - width + 4 * radius;
 			

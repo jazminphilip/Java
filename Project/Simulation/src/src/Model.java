@@ -46,8 +46,8 @@ public class Model implements ActionListener //TIMER LISTENER
 		if(((Clock) clock).isPaused() == false) {
 			accelerationCalculator.update();
 			collisionCalculator.update();
-			viewer.repaint();
 		}
+		viewer.repaint();
 	}
 	
 	public void togglePaused() {
@@ -73,9 +73,9 @@ public class Model implements ActionListener //TIMER LISTENER
 		collisionCalculator = new CollisionCalculator(list, (Clock) clock, viewer);
 		listCalculator = new ListCalculator(list);
 		
-		listCalculator.center(this, viewer, 500, 500, 300);
-		listCalculator.center(this, viewer, 900, 600, 100);
-		listCalculator.center(this, viewer, 600, 800, 100);
+		//listCalculator.center(this, viewer, 500, 500, 300);
+		//listCalculator.center(this, viewer, 900, 600, 100);
+		//listCalculator.center(this, viewer, 600, 800, 100);
 		
 		//OHHHH MY GOD IT WORKS!!!!!
 	}
