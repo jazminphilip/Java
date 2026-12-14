@@ -21,14 +21,9 @@ package src;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.util.ArrayList;
-import java.util.LinkedList;
-import java.util.Random;
-
-import javax.swing.Timer;
 
 import src.Calculators.AccelerationCalculator;
 import src.Calculators.CollisionCalculator;
-import src.Calculators.ListCalculator;
 
 /**
  * Purpose: The reponsibility of Model is ...
@@ -38,12 +33,20 @@ import src.Calculators.ListCalculator;
  */
 public class Model implements ActionListener //TIMER LISTENER
 {	
+	ArrayList<Particle> list = new ArrayList<>();
+	
+
+	AccelerationCalculator accelerationCalculator;
+	CollisionCalculator collisionCalculator;
+	private Clock clock;
+	private boolean isPaused = false;
+	
 	public ArrayList<Particle> getList() {
 		return list;
 	}
 	
 	public void updateState() {
-		if(((Clock) clock).isPaused() == false) {
+		if(clock.isPaused() == false) {
 			accelerationCalculator.update();
 			collisionCalculator.update();
 		}
@@ -64,28 +67,14 @@ public class Model implements ActionListener //TIMER LISTENER
 	public Model() {
 		int time = 15; //number of frames per second
 		clock = new Clock(time, this); //i should move this to the model class? no to the pause timer play class thing
-		this.viewer = new Viewer(list, (Clock) clock);
+		this.viewer = new Viewer(list, clock);
 		viewer.setList(list);
 		
 		clock.start();
 		
 		accelerationCalculator = new AccelerationCalculator(list);
-		collisionCalculator = new CollisionCalculator(list, (Clock) clock, viewer);
-		listCalculator = new ListCalculator(list);
-		
-		//listCalculator.center(this, viewer, 500, 500, 300);
-		//listCalculator.center(this, viewer, 900, 600, 100);
-		//listCalculator.center(this, viewer, 600, 800, 100);
-		
-		//OHHHH MY GOD IT WORKS!!!!!
+		collisionCalculator = new CollisionCalculator(list, clock, viewer);
 	}
-	
-	ArrayList<Particle> list = new ArrayList<>();
-	ListCalculator listCalculator;
-	AccelerationCalculator accelerationCalculator;
-	CollisionCalculator collisionCalculator;
-	private Timer clock;
-	private boolean isPaused = false;
 	
 	@Override
 	public void actionPerformed(ActionEvent e)

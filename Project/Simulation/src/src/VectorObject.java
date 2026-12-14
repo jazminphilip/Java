@@ -53,10 +53,10 @@ public class VectorObject
 		return output;
 	}
 	
-	public static VectorObject dot(VectorObject vector1, VectorObject vector2) {
-		VectorObject output = new VectorObject();
-		output.setx(vector1.getx() * vector2.getx());
-		output.sety(vector1.gety() * vector2.gety());
+	public static double dot(VectorObject v1, VectorObject v2) {
+		double output = 0;
+		output += v1.getx() * v2.getx();
+		output += v1.gety() * v2.gety();
 		return output;
 	}
 	
@@ -106,6 +106,15 @@ public class VectorObject
 	public void add(VectorObject p) {
 		this.x += p.getx();
 		this.y += p.gety();
+	}
+	
+	public VectorObject project(VectorObject direction) {
+		double comp = dot(this, direction);
+		comp /= Math.pow(direction.getMagnitude() , 2);
+		
+		VectorObject output = direction.scale(comp);
+		
+		return output;
 	}
 	
 	@Override

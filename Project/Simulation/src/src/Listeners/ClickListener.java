@@ -19,9 +19,12 @@
 */
 package src.Listeners;
 
+import java.awt.Dimension;
 import java.awt.event.MouseEvent;
 import java.awt.event.MouseListener;
 import java.util.ArrayList;
+
+import javax.swing.JTextField;
 
 import src.Particle;
 import src.Viewer;
@@ -35,33 +38,66 @@ import src.Viewer;
 public class ClickListener implements MouseListener
 {
 	private ArrayList<Particle> list;
-	private Viewer viewer;
+	
+	private Double radius = 10.0;
+	private Double mass = 10.0;
+	
+	private JTextField massBox = null;
+	private JTextField radiusBox = null;
+	
 	
 	public ClickListener(ArrayList<Particle> list, Viewer viewer) {
 		this.list = list;
-		this.viewer = viewer;
 	}
 	
+	public void addBoxes(JTextField massBox, JTextField radiusBox) {
+		this.massBox = massBox;
+		
+		this.radiusBox = radiusBox;
+
+	}
+
+	
 	@Override
-	public void mouseClicked(MouseEvent e)
-	{
-		System.out.println("click");
+	public void mouseClicked(MouseEvent click)
+	{		
+		 
+		//THIS IS FOR PARTICLE CHANGES
+		try {
+			mass = Double.parseDouble(massBox.getText());
+		}
+		catch(Exception e) {
+			massBox.setText(mass.toString());
+		}
+		
+		try {
+			radius = Double.parseDouble(radiusBox.getText());
+		}
+		catch(Exception e) {
+			radiusBox.setText(radius.toString());
+		}
+		
+		
 	}
 
 	@Override
 	public void mousePressed(MouseEvent e)
 	{
 		
+		
 	}
 
 	@Override
 	public void mouseReleased(MouseEvent e)
 	{
+		Particle p = new Particle();
 		int x = e.getX();
 		int y = e.getY();
-		Particle p = new Particle(viewer);
-		
 		p.setPosition(x,y);
+		
+		p.setRadius(radius.intValue());
+		p.setMass(mass);
+		
 		list.add(p);
 		
 	}
@@ -69,7 +105,6 @@ public class ClickListener implements MouseListener
 	@Override
 	public void mouseEntered(MouseEvent e)
 	{
-		// TODO Auto-generated method stub
 		
 	}
 

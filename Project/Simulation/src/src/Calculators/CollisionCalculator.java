@@ -25,6 +25,7 @@ import javax.swing.Timer;
 
 import src.Clock;
 import src.Particle;
+import src.VectorObject;
 import src.Viewer;
 
 /**
@@ -38,20 +39,30 @@ public class CollisionCalculator
 	private final ArrayList<Particle> list;
 	private final Viewer viewer;
 	private final Clock clock;
+	private final double dt;
 	
 	public CollisionCalculator(ArrayList<Particle> list, Clock clock, Viewer viewer) {
 		this.list = list;
 		this.viewer = viewer;		
 		this.clock = clock;
+		this.dt = clock.getFPS() * .01;
 	}
 	
 	public void update() {
 		for(Particle p : list) {
-			p.updateNew();
+			updateWallCollision(p);
+		}
+		
+		for(Particle p1 : list) {
+			for(Particle p2 : list) {
+				if(p1 != p2) {
+					updateParticleCollision(p1, p2);
+				}
+			}
 		}
 	}	
 	
-	public void updateNew(Particle p) {
+	public void updateWallCollision(Particle p) {
 
 		double Vx = p.getVelocity().getx();
 		double Vy = p.getVelocity().gety();
@@ -64,8 +75,6 @@ public class CollisionCalculator
 		int radius = p.getRadius();
 		
 		if(p.isUpdatable() == true) {
-			int dt = clock.getFPS();
-			
 			Vx = Vx + Ax * dt;
 			Vy = Vy + Ay * dt;
 		
@@ -73,9 +82,9 @@ public class CollisionCalculator
 		double Sy = p.getPosition().gety() + Vy * dt;
 			
 		//RIGHT
-			double right = width - 4 * radius - 1000;
+			double right = width - radius;
 			if(Sx >= right && Vx > 0) {
-				double nextDistance = Sx - width + 4 * radius;
+				double nextDistance = Sx - width + radius;
 			
 				Vx = Vx * -1;
 				Sx = right - nextDistance;
@@ -91,7 +100,7 @@ public class CollisionCalculator
 
 		
 		//DOWN
-			double down = height - 6 * radius;
+			double down = height - radius;
 			if(Sy >= down && Vy > 0) {
 				double nextDistance = Sy - down;
 				Vy = Vy * -1;
@@ -108,8 +117,69 @@ public class CollisionCalculator
 			}
 		
 			p.setPosition(Sx, Sy);
-			p.setVelocity(Vx,Vy);
+			p.setVelocity(Vx, Vy);
 		}
 		
+	}
+		
+	
+	public void updateParticleCollision(Particle p1, Particle p2) {
+		VectorObject p1predicted = VectorObject.add(p1.getPosition(), p1.getVelocity().scale(dt));
+		VectorObject p2predicted = VectorObject.add(p2.getPosition(), p2.getVelocity().scale(dt));
+		
+		VectorObject p1current = p1.getPosition();
+		VectorObject p2current = p2.getPosition();
+		
+		VectorObject predictedLength = VectorObject.add(p2predicted, p1predicted.scale(-1));
+		VectorObject currentLength = VectorObject.add(p2current, p1current.scale(-1));
+
+				
+		//if they will phase into one another
+		if(predictedLength.getMagnitude() < p1.getRadius() + p2.getRadius()) {
+			
+			VectorObject axis = VectorObject.add(p2current, p1current.scale(-1));
+			axis = axis.getUnit();
+			
+			VectorObject v1i = p1.getVelocity().project(axis);
+			VectorObject v2i = p2.getVelocity().project(axis);
+			
+			
+				//if they will get closer to one another and they are about to phase into one another
+			
+			double m1 = p1.getMass();
+			double m2 = p2.getMass();
+			
+			if(predictedLength.getMagnitude() < currentLength.getMagnitude()) {
+					
+				VectorObject v1f = v1i.scale((m1 - m2));
+					v1f = VectorObject.add(v1f, v2i.scale(2 * m2));
+					v1f = v1f.scale(1/(m1 + m2));
+						
+				VectorObject v2f = v2i.scale(m2 - m1);
+					v2f = VectorObject.add(v2f, v1i.scale(2 * m1));
+					v2f = v2f.scale(1/(m1 + m2));
+						
+					//i can set both in such a way because then when the loop gets to p2 it just isnt going to collide
+				
+				p1.setVelocity(v1f);
+				p2.setVelocity(v2f);
+			}
+			
+			//if they are already phasing currently
+			if(currentLength.getMagnitude() < p1.getRadius() + p2.getRadius()) {
+				double overlap = currentLength.getMagnitude() - p1.getRadius() - p2.getRadius();
+				
+				//p1 moves a lot if p2 has high mass
+				VectorObject p1correctionVector = axis.scale(overlap * m2 / (m1 + m2));
+				VectorObject p2correctionVector = axis.scale(overlap * m1 / (m1 + m2));
+				
+				
+				VectorObject p1new = VectorObject.add(p1current, p1correctionVector);
+				VectorObject p2new = VectorObject.add(p2current, p2correctionVector.scale(-1));
+				
+				p1.setPosition(p1new);
+				p2.setPosition(p2new);
+			}
+		}
 	}
 }

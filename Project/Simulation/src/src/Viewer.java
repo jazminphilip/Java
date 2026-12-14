@@ -46,6 +46,11 @@ public class Viewer extends JFrame
 	PauseButton pauseButton;
 	SaveButton saveButton;
 	LoadButton loadButton;
+	ClearButton clearButton;
+	
+	JTextField radiusBox;
+	JTextField massBox;
+	
 	ClickListener clicker;
 	
 	Clock clock;	
@@ -53,10 +58,13 @@ public class Viewer extends JFrame
 	public Viewer(ArrayList<Particle> list, Clock clock) {
 		this.list = list;
 		
+		//THIS IS FOR THE OUTSIDE BOX
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-		setTitle("box");
-		Dimension minSize = new Dimension(500,300);					
-		setMinimumSize(minSize);
+		setTitle("Simulation");
+		Dimension minSize = new Dimension(1200,800);					
+		this.setMinimumSize(minSize);
+		
+		Dimension size = new Dimension(80, 30);
 		
 		this.clock = clock;
 		
@@ -67,35 +75,52 @@ public class Viewer extends JFrame
 		j.setLayout(new BorderLayout());
 		    
 		JPanel mouse = new JPanel();
-		    
+		
 		clicker = new ClickListener(list, this);
+		
 		mouse.addMouseListener(clicker);
+		
+				
+		//THIS IS FOR CUSTOMIZING THE PARTICLES
+		
+		radiusBox = new JTextField();
+		massBox = new JTextField();
+		
+		new TextPrompt("Radius", radiusBox);
+		new TextPrompt("Mass", massBox);
+		
+		clicker.addBoxes(massBox, radiusBox);
 		    
 		particlePanel.addMouseListener(clicker);
-		    
-		
-		
-		    
-		    
+		   
+	   
+		//THIS IS FOR THE BUTTONS
 		
 		JPanel buttonPanel = new JPanel();
 		    
-		pauseButton = new PauseButton("Pause", new PauseListener(clock));
+		pauseButton = new PauseButton(clock);
 		
-	    saveButton = new SaveButton(" Save ");
-	    saveButton.addActionListener(new SaveListener(list));
+	    saveButton = new SaveButton(list);
 	    
-	    File file = new File("src//src//Scenarios", "scenario" + ".txt"); // change this later
-	    loadButton = new LoadButton(" Load ", new LoadListener(list, this, file));
+	    loadButton = new LoadButton(list);
 	    
-	    buttonPanel.setLayout(new BoxLayout(buttonPanel, BoxLayout.Y_AXIS));
+	    clearButton = new ClearButton(list);
+	   	    
+	    buttonPanel.setLayout(new FlowLayout());
 	    buttonPanel.setOpaque(false);
 	    
-	    buttonPanel.add(saveButton);
-	    buttonPanel.add(pauseButton);
-	    buttonPanel.add(loadButton);
-	   
-	    particlePanel.setLayout(new BorderLayout());
+	    JComponent array[] = {pauseButton, saveButton, loadButton, clearButton, massBox, radiusBox};
+	    
+	    //superclass for everything
+	    for(JComponent component : array) {
+	    	component.setMaximumSize(size);
+	    	component.setMinimumSize(size);
+	    	component.setPreferredSize(size);
+	    	buttonPanel.add(component);
+	    }
+	    
+	    //THIS IS WHERE I ADD EVERYTHING TO THE PANEL SO IT CAN BE SEEN	    
+	    
 	    particlePanel.add(buttonPanel, BorderLayout.EAST);
 
 	    add(particlePanel, BorderLayout.CENTER);

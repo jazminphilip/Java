@@ -20,7 +20,6 @@
 package src;
 import java.awt.*;
 import java.util.ArrayList;
-import java.util.LinkedList;
 
 import javax.swing.*;
 
@@ -45,6 +44,8 @@ public class Panel extends JPanel //paintComponent was used
 			Particle particle = list.get(i);
 			VectorObject position = particle.getPosition();
 			g.drawOval((int) position.getx(), (int) position.gety(), 2 * particle.getRadius(), 2 * particle.getRadius());
+				//type cast to int to fit arguments
+				//multiply by two because its the semi major and semi minor axis of an oval no radii
 		}		
 	}
 }

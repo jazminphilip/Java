@@ -33,11 +33,8 @@ public class Particle
 	
 	private double mass = 10;
 	private int radius = 10;
-	private Viewer viewer;
-	private double dt = .15;
 	
-	public Particle(Viewer viewer) {
-		this.viewer = viewer;
+	public Particle() {
 		this.position = new VectorObject();
 		this.velocity = new VectorObject();
 		this.acceleration = new VectorObject();
@@ -105,69 +102,14 @@ public class Particle
 		return updateable;
 	}
 	
-	public void updateNew() {
-
-		double Vx = this.getVelocity().getx();
-		double Vy = this.getVelocity().gety();
+	
 		
-		double Ax = this.getAcceleration().getx();
-		double Ay = this.getAcceleration().gety();
-		
-		int height = viewer.getHeight();
-		int width = viewer.getWidth();
-		int radius = this.getRadius();
-		
-		if(this.updateable == true) {
-			Vx = Vx + Ax * dt;
-			Vy = Vy + Ay * dt;
-		
-		double Sx = this.getPosition().getx() + Vx * dt;
-		double Sy = this.getPosition().gety() + Vy * dt;
-			
-		//RIGHT
-			double right = width - 4 * radius;
-			if(Sx >= right && Vx > 0) {
-				double nextDistance = Sx - width + 4 * radius;
-			
-				Vx = Vx * -1;
-				Sx = right - nextDistance;
-			}
-		
-		//LEFT
-			double left = 0;
-			if(Sx <= left && Vx < 0) {
-				double nextDistance = Sx * -1; //strictly to left (is negative)
-				Vx = Vx * -1;
-				Sx = left + nextDistance;
-			}
-
-		
-		//DOWN
-			double down = height - 6 * radius;
-			if(Sy >= down && Vy > 0) {
-				double nextDistance = Sy - down;
-				Vy = Vy * -1;
-				Sy = down - nextDistance;
-			}
-		
-		
-		//UP
-			double up = 0;
-			if(Sy <= up && Vy < 0) {
-				double nextDistance = up - Sy;
-				Vy = Vy * -1;
-				Sy = up + nextDistance;
-			}
-		
-			this.setPosition(Sx, Sy);
-			this.setVelocity(Vx,Vy);
-		}
-		
-	}
 	@Override
 	public String toString() {
 		String output = "Position: " + position.toString();
 		   output += "\nVelocity: " + velocity.toString();
+		   output += "\nMass: " + mass;
+		   output += "\nRadius: " + radius;
 		
 		return output;
 	}

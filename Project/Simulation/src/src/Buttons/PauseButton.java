@@ -19,9 +19,12 @@
 */
 package src.Buttons;
 
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
+
 import javax.swing.JButton;
 
-import src.Listeners.PauseListener;
+import src.Clock;
 
 /**
  * Purpose: The reponsibility of PauseButton is ...
@@ -31,15 +34,30 @@ import src.Listeners.PauseListener;
  */
 public class PauseButton extends JButton
 {
-	PauseListener p;
-	public PauseButton() {
+	Clock clock = null;
+	PauseButton button = this;
+	String buttonText = "Play";
+
+	public PauseButton(Clock clock) {
 		super();
+		this.setText(buttonText);
+		this.addActionListener(new PauseListener());
+		this.clock = clock;
 	}
 	
-	public PauseButton(String name, PauseListener p) {
-		super(name);
-		this.addActionListener(p);
-		this.p = p;
+
+	private class PauseListener implements ActionListener
+	{
+		
+		@Override
+		public void actionPerformed(ActionEvent e)
+		{
+			clock.toggleState();
+			
+			buttonText = (buttonText.equals("Pause")) ? "Play" : "Pause";
+			
+			button.setText(buttonText);
+			}
+		}
+		
 	}
-	
-}

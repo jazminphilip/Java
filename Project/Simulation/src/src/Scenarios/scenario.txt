@@ -1,757 +1,1009 @@
 Particle 1
-Position: 224.0 103.0
-Velocity: 0.0 0.0
+Position: 492.9046166375916 281.02025432853696
+Velocity: 0.24425868464093847 0.1881851782542467
+Mass: 10.0
+Radius: 10
 
 Particle 2
-Position: 255.0 87.0
-Velocity: 0.0 0.0
+Position: 483.6504195869143 298.7989083683979
+Velocity: -0.033075255213183816 0.004505118151653362
+Mass: 10.0
+Radius: 10
 
 Particle 3
-Position: 250.0 162.0
-Velocity: 0.0 0.0
+Position: 667.9534240560911 327.0864390932686
+Velocity: 0.41926382969963233 0.058148619165914364
+Mass: 10.0
+Radius: 10
 
 Particle 4
-Position: 164.0 69.0
-Velocity: 0.0 0.0
+Position: 428.3297706657464 254.3408147192616
+Velocity: -0.00898170981135945 -0.017740540164848807
+Mass: 10.0
+Radius: 10
 
 Particle 5
-Position: 347.0 109.0
-Velocity: 0.0 0.0
+Position: 632.1389553314151 345.2972852552061
+Velocity: -0.02559346861469768 -0.016489728668992922
+Mass: 10.0
+Radius: 10
 
 Particle 6
-Position: 218.0 256.0
-Velocity: 0.0 0.0
+Position: 649.9107835025707 336.15566832550667
+Velocity: -0.13580754117851496 -0.0884405804034843
+Mass: 10.0
+Radius: 10
 
 Particle 7
-Position: 118.0 135.0
-Velocity: 0.0 0.0
+Position: 664.8954365369134 386.88039163625467
+Velocity: 0.04595258882487287 -0.03549242072052725
+Mass: 10.0
+Radius: 10
 
 Particle 8
-Position: 281.0 39.0
-Velocity: 0.0 0.0
+Position: 682.6479702887419 377.53379063530184
+Velocity: 0.039379307194533635 0.025030372144434893
+Mass: 10.0
+Radius: 10
 
 Particle 9
-Position: 298.0 147.0
-Velocity: 0.0 0.0
+Position: 648.0446393240021 376.1202716864691
+Velocity: -0.005768779812691198 0.1361351975690293
+Mass: 10.0
+Radius: 10
 
 Particle 10
-Position: 188.0 212.0
-Velocity: 0.0 0.0
+Position: 648.8641275337619 356.1527528530904
+Velocity: -0.38342322834289955 0.1937259681856505
+Mass: 10.0
+Radius: 10
 
 Particle 11
-Position: 152.0 143.0
-Velocity: 0.0 0.0
+Position: 665.7596949407568 367.01445693043627
+Velocity: 4.5795646525205854E-5 -0.0010043235115777345
+Mass: 10.0
+Radius: 10
 
 Particle 12
-Position: 211.0 158.0
-Velocity: 0.0 0.0
+Position: 681.8930823285381 397.5213985192315
+Velocity: 0.24499785906400554 -0.07608952846308566
+Mass: 10.0
+Radius: 10
 
 Particle 13
-Position: 179.0 228.0
-Velocity: 0.0 0.0
+Position: 683.5686878364758 357.67664298840293
+Velocity: 0.009801120693157757 0.006196788905259279
+Mass: 10.0
+Radius: 10
 
 Particle 14
-Position: 195.0 175.0
-Velocity: 0.0 0.0
+Position: 666.6449179442365 347.0189691036131
+Velocity: 7.981194258167757E-5 -0.0017503194412890888
+Mass: 10.0
+Radius: 10
 
 Particle 15
-Position: 311.0 248.0
-Velocity: 0.0 0.0
+Position: 445.36418503877195 244.09099523788908
+Velocity: 0.007576750152869915 0.19323467251618417
+Mass: 10.0
+Radius: 10
 
 Particle 16
-Position: 380.0 215.0
-Velocity: 0.0 0.0
+Position: 462.29853431362733 233.41692423588424
+Velocity: -0.0716459197969018 -0.3067887034876404
+Mass: 10.0
+Radius: 10
 
 Particle 17
-Position: 326.0 98.0
-Velocity: 0.0 0.0
+Position: 461.47336503083125 213.40028446373586
+Velocity: 0.07472690331481502 -0.047359361365297864
+Mass: 10.0
+Radius: 10
 
 Particle 18
-Position: 209.0 45.0
-Velocity: 0.0 0.0
+Position: 444.5869378125692 224.11496561563476
+Velocity: 0.005098028418265344 0.02204304535459338
+Mass: 10.0
+Radius: 10
 
 Particle 19
-Position: 109.0 166.0
-Velocity: 0.0 0.0
+Position: 754.012242309197 401.4138158720913
+Velocity: -0.18405089655466966 -0.1458642221391733
+Mass: 10.0
+Radius: 10
 
 Particle 20
-Position: 192.0 242.0
-Velocity: 0.0 0.0
+Position: 839.4018572289004 330.1837952047188
+Velocity: 0.21848912781767937 0.032282415192385554
+Mass: 10.0
+Radius: 10
 
 Particle 21
-Position: 332.0 196.0
-Velocity: 0.0 0.0
+Position: 827.0330059084359 345.8158755417013
+Velocity: 0.3124083244743072 -0.39391020034299634
+Mass: 10.0
+Radius: 10
 
 Particle 22
-Position: 312.0 79.0
-Velocity: 0.0 0.0
+Position: 794.9336634582216 358.68639645214813
+Velocity: 0.012812196508017858 0.018094903943700825
+Mass: 10.0
+Radius: 10
 
 Particle 23
-Position: 197.0 56.0
-Velocity: 0.0 0.0
+Position: 814.6710180900601 361.3382680609326
+Velocity: -0.2404505454274331 -0.5819366155639676
+Mass: 10.0
+Radius: 10
 
 Particle 24
-Position: 107.0 127.0
-Velocity: 0.0 0.0
+Position: 836.8933406019352 417.14574543316087
+Velocity: 0.018809528996395583 -0.015762728026487635
+Mass: 10.0
+Radius: 10
 
 Particle 25
-Position: 172.0 211.0
-Velocity: 0.0 0.0
+Position: 849.3569303013184 401.57893111014073
+Velocity: -0.02769218967480229 -0.06838010274206634
+Mass: 10.0
+Radius: 10
 
 Particle 26
-Position: 270.0 195.0
-Velocity: 0.0 0.0
+Position: 846.4992047257808 348.8805467169014
+Velocity: -0.009273184185587886 0.010994061003196602
+Mass: 10.0
+Radius: 10
 
 Particle 27
-Position: 292.0 103.0
-Velocity: 0.0 0.0
+Position: 873.0468866749454 319.80242966225427
+Velocity: 0.2968867801406307 -0.2982271813341497
+Mass: 10.0
+Radius: 10
 
 Particle 28
-Position: 177.0 47.0
-Velocity: 0.0 0.0
+Position: 895.2204312763679 294.1629940408825
+Velocity: -0.016850299537147617 0.10097175109635602
+Mass: 10.0
+Radius: 10
 
 Particle 29
-Position: 122.0 139.0
-Velocity: 0.0 0.0
+Position: 879.8714067246934 281.36515705494406
+Velocity: -0.018180092675227712 0.10303134678393949
+Mass: 10.0
+Radius: 10
 
 Particle 30
-Position: 195.0 213.0
-Velocity: 0.0 0.0
+Position: 860.6129324532469 276.0710488479288
+Velocity: 0.06762389247825062 -0.394962301551927
+Mass: 10.0
+Radius: 10
 
 Particle 31
-Position: 352.0 177.0
-Velocity: 0.0 0.0
+Position: 878.6998193182229 242.22726766476873
+Velocity: -0.004313307033676991 -0.01795968372519245
+Mass: 10.0
+Radius: 10
 
 Particle 32
-Position: 347.0 81.0
-Velocity: 0.0 0.0
+Position: 910.4729950965029 307.00899987380154
+Velocity: -0.31634078645038466 0.1201035389594559
+Mass: 10.0
+Radius: 10
 
 Particle 33
-Position: 182.0 41.0
-Velocity: 0.0 0.0
+Position: 891.7428744029778 313.91948937383154
+Velocity: -0.3257890052255311 -0.4125535641608103
+Mass: 10.0
+Radius: 10
 
 Particle 34
-Position: 124.0 108.0
-Velocity: 0.0 0.0
+Position: 876.5581613463132 300.9268600082759
+Velocity: -0.21457199680174704 1.1779578257379335
+Mass: 10.0
+Radius: 10
 
 Particle 35
-Position: 182.0 194.0
-Velocity: 0.0 0.0
+Position: 858.9284011373283 333.99783656997175
+Velocity: 0.01182155671332518 0.028799402563113585
+Mass: 10.0
+Radius: 10
 
 Particle 36
-Position: 267.0 211.0
-Velocity: 0.0 0.0
+Position: 866.582689159885 352.25992123502374
+Velocity: -0.2908940952282621 -0.26830682960371915
+Mass: 10.0
+Radius: 10
 
 Particle 37
-Position: 314.0 134.0
-Velocity: 0.0 0.0
+Position: 854.1394449597046 367.276728681842
+Velocity: 0.15639123597940685 -0.20098359448158917
+Mass: 10.0
+Radius: 10
 
 Particle 38
-Position: 268.0 93.0
-Velocity: 0.0 0.0
+Position: 861.7062583641017 385.7847818904805
+Velocity: -0.08979356194987394 0.04402807681815321
+Mass: 10.0
+Radius: 10
 
 Particle 39
-Position: 192.0 109.0
-Velocity: 0.0 0.0
+Position: 834.5004249067022 364.2868007789277
+Velocity: 0.006092722156477146 -0.00791890256901742
+Mass: 10.0
+Radius: 10
 
 Particle 40
-Position: 194.0 153.0
-Velocity: 0.0 0.0
+Position: 842.0687000441532 382.93482535714764
+Velocity: 0.13261767862154175 -0.16526551052436045
+Mass: 10.0
+Radius: 10
 
 Particle 41
-Position: 273.0 217.0
-Velocity: 0.0 0.0
+Position: 822.4402467061016 379.9413617724557
+Velocity: 0.6590686088170096 -0.8484787850667775
+Mass: 10.0
+Radius: 10
 
 Particle 42
-Position: 322.0 164.0
-Velocity: 0.0 0.0
+Position: 829.7567072705926 398.5826449173581
+Velocity: 0.05329489514390793 0.007687053249364072
+Mass: 10.0
+Radius: 10
 
 Particle 43
-Position: 281.0 136.0
-Velocity: 0.0 0.0
+Position: 802.716170614116 377.0945091027515
+Velocity: 0.6901078893577629 -0.9050771801488037
+Mass: 10.0
+Radius: 10
 
 Particle 44
-Position: 298.0 217.0
-Velocity: 0.0 0.0
+Position: 810.1931674334915 395.76005068695423
+Velocity: 0.03317137080211086 0.0046725572952445735
+Mass: 10.0
+Radius: 10
 
 Particle 45
-Position: 236.0 242.0
-Velocity: 0.0 0.0
+Position: 782.8101035433157 374.4980086524306
+Velocity: 0.47373630328549743 -0.6335476469478089
+Mass: 10.0
+Radius: 10
 
 Particle 46
-Position: 227.0 190.0
-Velocity: 0.0 0.0
+Position: 790.5569742305812 393.02888680746025
+Velocity: 0.018743727300948455 -0.03908319636480029
+Mass: 10.0
+Radius: 10
 
 Particle 47
-Position: 262.0 129.0
-Velocity: 0.0 0.0
+Position: 770.7439914939303 390.4732616142936
+Velocity: 0.037053321201893 0.028495990092425545
+Mass: 10.0
+Radius: 10
 
 Particle 48
-Position: 243.0 106.0
-Velocity: 0.0 0.0
+Position: 807.12603963546 342.86567251273635
+Velocity: -0.17984914573794752 0.22504376149594948
+Mass: 10.0
+Radius: 10
 
 Particle 49
-Position: 177.0 106.0
-Velocity: 0.0 0.0
+Position: 819.5961138257237 327.2996499666255
+Velocity: -0.051659889182643984 0.18536558437718545
+Mass: 10.0
+Radius: 10
 
 Particle 50
-Position: 173.0 164.0
-Velocity: 0.0 0.0
+Position: 939.2716306649619 240.94652269953679
+Velocity: -1.608041887625604E-4 9.456685441452385E-4
+Mass: 10.0
+Radius: 10
 
 Particle 51
-Position: 158.0 194.0
-Velocity: 0.0 0.0
+Position: 859.2768330194739 237.21138160739537
+Velocity: -0.4676191637771065 -0.11730531653690346
+Mass: 10.0
+Radius: 10
 
 Particle 52
-Position: 179.0 242.0
-Velocity: 0.0 0.0
+Position: 864.0824513181223 256.47409664755617
+Velocity: 0.00863139471478164 0.002327100588397891
+Mass: 10.0
+Radius: 10
 
 Particle 53
-Position: 222.0 255.0
-Velocity: 0.0 0.0
+Position: 897.5285790290851 235.427838595712
+Velocity: -0.03190114878160737 -0.1394531933974164
+Mass: 10.0
+Radius: 10
 
 Particle 54
-Position: 231.0 225.0
-Velocity: 0.0 0.0
+Position: 883.0794057040156 261.64434196148244
+Velocity: -1.2198849008379236 0.42985922214109906
+Mass: 10.0
+Radius: 10
 
 Particle 55
-Position: 255.0 196.0
-Velocity: 0.0 0.0
+Position: 898.3340405896341 274.5392041602167
+Velocity: -1.0651128392155274 0.39100896994176737
+Mass: 10.0
+Radius: 10
 
 Particle 56
-Position: 261.0 171.0
-Velocity: 0.0 0.0
+Position: 901.8105443266321 254.83557102116038
+Velocity: -0.8249596722915933 0.3034853950048678
+Mass: 10.0
+Radius: 10
 
 Particle 57
-Position: 240.0 150.0
-Velocity: 0.0 0.0
+Position: 913.6211546892142 287.17804750643506
+Velocity: -0.695171678260826 0.2666605394939839
+Mass: 10.0
+Radius: 10
 
 Particle 58
-Position: 242.0 127.0
-Velocity: 0.0 0.0
+Position: 917.0770259936671 267.5680355273661
+Velocity: -0.5291457684616543 0.1919995691084986
+Mass: 10.0
+Radius: 10
 
 Particle 59
-Position: 194.0 134.0
-Velocity: 0.0 0.0
+Position: 852.5624767917881 315.1771056221265
+Velocity: -0.11165652870430692 0.4638541111352128
+Mass: 10.0
+Radius: 10
 
 Particle 60
-Position: 181.0 147.0
-Velocity: 0.0 0.0
+Position: 932.4209168730423 280.21994097308504
+Velocity: 0.0033285912933289762 -0.020165260019613482
+Mass: 10.0
+Radius: 10
 
 Particle 61
-Position: 157.0 171.0
-Velocity: 0.0 0.0
+Position: 935.9088438669497 260.570126973232
+Velocity: -0.010437783062425633 -0.008647459872256345
+Mass: 10.0
+Radius: 10
 
 Particle 62
-Position: 138.0 196.0
-Velocity: 0.0 0.0
+Position: 951.2316276833295 273.3546067366682
+Velocity: -3.6150663245697757E-4 0.002087963194070236
+Mass: 10.0
+Radius: 10
 
 Particle 63
-Position: 148.0 240.0
-Velocity: 0.0 0.0
+Position: 928.974148251824 299.9046537660311
+Velocity: -0.8979726451117499 -0.7442724103813916
+Mass: 10.0
+Radius: 10
 
 Particle 64
-Position: 194.0 265.0
-Velocity: 0.0 0.0
+Position: 947.8276975121356 293.01548438180595
+Velocity: -0.03235628718105112 0.18403514176402164
+Mass: 10.0
+Radius: 10
 
 Particle 65
-Position: 250.0 279.0
-Velocity: 0.0 0.0
+Position: 944.3642572634757 312.71203635417595
+Velocity: 0.003936916944535245 0.02147004281334184
+Mass: 10.0
+Radius: 10
 
 Particle 66
-Position: 259.0 254.0
-Velocity: 0.0 0.0
+Position: 880.7390727053815 338.21274501476495
+Velocity: 0.16744480575932635 -0.004238916497578299
+Mass: 10.0
+Radius: 10
 
 Particle 67
-Position: 248.0 234.0
-Velocity: 0.0 0.0
+Position: 920.5046069916942 247.84468708457555
+Velocity: -0.18928848869187365 -0.15682109893004764
+Mass: 10.0
+Radius: 10
 
 Particle 68
-Position: 234.0 218.0
-Velocity: 0.0 0.0
+Position: 857.3161958449682 295.7282187330603
+Velocity: 0.009888680693285249 -8.757613005334786E-4
+Mass: 10.0
+Radius: 10
 
 Particle 69
-Position: 210.0 236.0
-Velocity: 0.0 0.0
+Position: 503.6344729659526 297.8936200983906
+Velocity: 0.01642592831076899 -0.05670419389013754
+Mass: 10.0
+Radius: 10
 
 Particle 70
-Position: 211.0 232.0
-Velocity: 0.0 0.0
+Position: 834.2459654929454 259.01282315735926
+Velocity: -0.005185575738146207 0.02996034452187539
+Mass: 2.0
+Radius: 20
 
 Particle 71
-Position: 224.0 198.0
-Velocity: 0.0 0.0
+Position: 787.570551554224 295.50743425169316
+Velocity: -0.0038491322238093043 -2.8195904779226556E-4
+Mass: 2.0
+Radius: 20
 
 Particle 72
-Position: 250.0 188.0
-Velocity: 0.0 0.0
+Position: 737.5985889935336 333.31478186134876
+Velocity: -0.017070975818408534 -0.07085643423074846
+Mass: 2.0
+Radius: 20
 
 Particle 73
-Position: 287.0 179.0
-Velocity: 0.0 0.0
+Position: 697.6626155068888 331.2074428039693
+Velocity: -0.16649679868969666 -0.008857392576020128
+Mass: 2.0
+Radius: 20
 
 Particle 74
-Position: 310.0 185.0
-Velocity: 0.0 0.0
+Position: 777.5926269427886 334.23486919206545
+Velocity: 0.8513218206796274 0.019214183523730166
+Mass: 2.0
+Radius: 20
 
 Particle 75
-Position: 334.0 221.0
-Velocity: 0.0 0.0
+Position: 827.4636625850194 298.4297094414455
+Velocity: 0.020654832794307243 0.001513020766334645
+Mass: 2.0
+Radius: 20
 
 Particle 76
-Position: 333.0 248.0
-Velocity: 0.0 0.0
+Position: 646.0908648307123 306.39985845011614
+Velocity: -0.014939639887116144 -0.11561868287334033
+Mass: 2.0
+Radius: 20
 
 Particle 77
-Position: 301.0 251.0
-Velocity: 0.0 0.0
+Position: 469.1397219186393 262.7109731029642
+Velocity: 0.13576243078207792 0.5813363864967132
+Mass: 2.0
+Radius: 20
 
 Particle 78
-Position: 283.0 241.0
-Velocity: 0.0 0.0
+Position: 492.03442890329296 229.4449508029047
+Velocity: 0.08669606166630764 -0.011580430265656298
+Mass: 2.0
+Radius: 20
 
 Particle 79
-Position: 259.0 214.0
-Velocity: 0.0 0.0
+Position: 481.21489645797783 190.811867208951
+Velocity: 0.20971760068074788 -0.23988445933446512
+Mass: 2.0
+Radius: 20
 
 Particle 80
-Position: 248.0 198.0
-Velocity: 0.0 0.0
+Position: 456.297125115292 159.411968575013
+Velocity: 0.032690135749296426 -0.06278637139251178
+Mass: 2.0
+Radius: 20
 
 Particle 81
-Position: 233.0 176.0
-Velocity: 0.0 0.0
+Position: 437.8373628321172 194.89204025923692
+Velocity: 0.02758434893550759 -0.03909884985201052
+Mass: 2.0
+Radius: 20
 
 Particle 82
-Position: 224.0 157.0
-Velocity: 0.0 0.0
+Position: 416.2889910126744 161.19274756424807
+Velocity: 0.05813795482907813 -0.052702257951299805
+Mass: 2.0
+Radius: 20
 
 Particle 83
-Position: 219.0 143.0
-Velocity: 0.0 0.0
+Position: 386.6532510433855 188.05764876400488
+Velocity: 0.006269321666692423 -0.005683161862660521
+Mass: 2.0
+Radius: 20
 
 Particle 84
-Position: 212.0 117.0
-Velocity: 0.0 0.0
+Position: 414.77831506973183 227.5765980242126
+Velocity: 0.0052970198431343905 -0.007508148334189451
+Mass: 2.0
+Radius: 20
 
 Particle 85
-Position: 204.0 92.0
-Velocity: 0.0 0.0
+Position: 496.58609091972295 562.6455350087948
+Velocity: 3.1198785045870014 5.275391677096025
+Mass: 2.0
+Radius: 20
 
 Particle 86
-Position: 220.0 81.0
-Velocity: 0.0 0.0
+Position: 516.9478469816626 597.0751572848824
+Velocity: 3.129117010350591 5.291013034255411
+Mass: 2.0
+Radius: 20
 
 Particle 87
-Position: 257.0 92.0
-Velocity: 0.0 0.0
+Position: 419.200694940618 282.91751146988685
+Velocity: -0.31379256523921045 -0.18018088298532792
+Mass: 2.0
+Radius: 20
 
 Particle 88
-Position: 269.0 108.0
-Velocity: 0.0 0.0
+Position: 453.91291177467843 302.8493982396427
+Velocity: -0.18102858619082532 0.02465756240911337
+Mass: 2.0
+Radius: 20
 
 Particle 89
-Position: 319.0 132.0
-Velocity: 0.0 0.0
+Position: 495.28731225466737 326.708978990134
+Velocity: -0.021711362440281268 0.0749501204522865
+Mass: 2.0
+Radius: 20
 
 Particle 90
-Position: 342.0 140.0
-Velocity: 0.0 0.0
+Position: 608.8672146104891 326.3651410602662
+Velocity: -0.12158831132268418 -0.09893295857295255
+Mass: 2.0
+Radius: 20
 
 Particle 91
-Position: 358.0 181.0
-Velocity: 0.0 0.0
+Position: 618.3348750285674 371.9502036346478
+Velocity: -0.10619901916029223 0.2054167576870457
+Mass: 2.0
+Radius: 20
 
 Particle 92
-Position: 359.0 201.0
-Velocity: 0.0 0.0
+Position: 641.0852735550436 405.2983139277837
+Velocity: -0.3953251345259073 0.30533744354350534
+Mass: 2.0
+Radius: 20
 
 Particle 93
-Position: 362.0 222.0
-Velocity: 0.0 0.0
+Position: 710.5120210983107 388.6375082647223
+Velocity: 1.97087666954709E-5 -8.885407970689409E-6
+Mass: 2.0
+Radius: 20
 
 Particle 94
-Position: 350.0 243.0
-Velocity: 0.0 0.0
+Position: 746.977473754315 372.19759456079095
+Velocity: 0.0029914044522741942 -0.0013486307577988122
+Mass: 2.0
+Radius: 20
 
 Particle 95
-Position: 329.0 242.0
-Velocity: 0.0 0.0
+Position: 738.7534273306375 429.6578924974543
+Velocity: -0.058213041612034624 0.014360254715657748
+Mass: 2.0
+Radius: 20
 
 Particle 96
-Position: 315.0 218.0
-Velocity: 0.0 0.0
+Position: 777.4410029784749 420.0112017494842
+Velocity: -0.5003849715809414 -0.22448124674321976
+Mass: 2.0
+Radius: 20
 
 Particle 97
-Position: 297.0 190.0
-Velocity: 0.0 0.0
+Position: 813.7758218793058 436.39609754101053
+Velocity: -0.009533962138892352 0.007989633990249753
+Mass: 2.0
+Radius: 20
 
 Particle 98
-Position: 278.0 168.0
-Velocity: 0.0 0.0
+Position: 853.2474622789232 442.4424488114427
+Velocity: -0.046637408228042326 0.059357145652830755
+Mass: 2.0
+Radius: 20
 
 Particle 99
-Position: 254.0 150.0
-Velocity: 0.0 0.0
+Position: 833.9469574532254 477.44780113249743
+Velocity: -0.12571489926903623 0.22760005354841223
+Mass: 2.0
+Radius: 20
 
 Particle 100
-Position: 240.0 143.0
-Velocity: 0.0 0.0
+Position: 904.7790545753567 440.63221338704267
+Velocity: 0.017126536028426297 -0.021841860295663772
+Mass: 2.0
+Radius: 20
 
 Particle 101
-Position: 221.0 138.0
-Velocity: 0.0 0.0
+Position: 880.0799887935569 472.0902217199611
+Velocity: -0.045111504006719094 0.0575317254234377
+Mass: 2.0
+Radius: 20
 
 Particle 102
-Position: 211.0 136.0
-Velocity: 0.0 0.0
+Position: 877.9170546114636 411.0630650764559
+Velocity: -0.09715418284517266 0.3484486779862488
+Mass: 2.0
+Radius: 20
 
 Particle 103
-Position: 184.0 130.0
-Velocity: 0.0 0.0
+Position: 928.4903317265038 376.07180334320424
+Velocity: 0.14499801310799273 0.012765520670329449
+Mass: 2.0
+Radius: 20
 
 Particle 104
-Position: 165.0 132.0
-Velocity: 0.0 0.0
+Position: 888.6444546540432 372.5638010161857
+Velocity: -0.25444058649568246 -0.02240076602885767
+Mass: 2.0
+Radius: 20
 
 Particle 105
-Position: 153.0 156.0
-Velocity: 0.0 0.0
+Position: 910.4002498597121 337.41336177088175
+Velocity: 0.002087408399814594 2.5468369513361784E-4
+Mass: 2.0
+Radius: 20
 
 Particle 106
-Position: 138.0 172.0
-Velocity: 0.0 0.0
+Position: 949.9675571096159 342.2558879383922
+Velocity: -0.45880551421829147 0.19245686365066475
+Mass: 2.0
+Radius: 20
 
 Particle 107
-Position: 130.0 198.0
-Velocity: 0.0 0.0
+Position: 973.1752714222273 374.86571106431273
+Velocity: 0.11209749618759231 0.15844594814471072
+Mass: 2.0
+Radius: 20
 
 Particle 108
-Position: 144.0 235.0
-Velocity: 0.0 0.0
+Position: 986.8581509054179 326.8012164836075
+Velocity: 0.08235833278203951 0.3405959671821103
+Mass: 2.0
+Radius: 20
 
 Particle 109
-Position: 213.0 210.0
-Velocity: 0.0 0.0
+Position: 977.4568343360323 287.92172000072856
+Velocity: 0.001868212213991531 0.00772606152203024
+Mass: 2.0
+Radius: 20
 
 Particle 110
-Position: 211.0 203.0
-Velocity: 0.0 0.0
+Position: 968.6156879792845 248.94319959523
+Velocity: 0.0560619178822933 0.11129942538683044
+Mass: 2.0
+Radius: 20
 
 Particle 111
-Position: 214.0 198.0
-Velocity: 0.0 0.0
+Position: 950.6364035059711 213.18248231863652
+Velocity: -0.1141067358281317 -0.22653549165233092
+Mass: 2.0
+Radius: 20
 
 Particle 112
-Position: 223.0 182.0
+Position: 550.0 78.0
 Velocity: 0.0 0.0
+Mass: 2.0
+Radius: 20
 
 Particle 113
-Position: 211.0 175.0
+Position: 630.0 120.0
 Velocity: 0.0 0.0
+Mass: 2.0
+Radius: 20
 
 Particle 114
-Position: 156.0 202.0
+Position: 806.0 112.0
 Velocity: 0.0 0.0
+Mass: 2.0
+Radius: 20
 
 Particle 115
-Position: 147.0 170.0
+Position: 892.0 76.0
 Velocity: 0.0 0.0
+Mass: 2.0
+Radius: 20
 
 Particle 116
-Position: 167.0 127.0
+Position: 1023.0 147.0
 Velocity: 0.0 0.0
+Mass: 2.0
+Radius: 20
 
 Particle 117
-Position: 236.0 101.0
+Position: 830.0 187.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 118
-Position: 265.0 115.0
+Position: 689.0 200.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 119
-Position: 305.0 138.0
+Position: 656.0 219.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 120
-Position: 319.0 137.0
+Position: 609.0 210.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 121
-Position: 305.0 123.0
+Position: 609.0 202.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 122
-Position: 280.0 127.0
+Position: 566.0 146.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 123
-Position: 274.0 120.0
+Position: 525.0 138.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 124
-Position: 249.0 103.0
+Position: 434.0 100.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 125
-Position: 219.0 98.0
+Position: 368.0 143.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 126
-Position: 183.0 99.0
+Position: 294.0 207.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 127
-Position: 154.0 120.0
+Position: 380.0 347.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 128
-Position: 147.0 138.0
+Position: 549.0 413.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 129
-Position: 142.0 156.0
+Position: 700.0 478.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 130
-Position: 133.0 177.0
+Position: 790.0 507.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 131
-Position: 160.0 221.0
+Position: 973.0 549.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 132
-Position: 169.0 249.0
+Position: 1025.0 485.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 133
-Position: 178.0 268.0
+Position: 1061.0 397.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 134
-Position: 196.0 281.0
+Position: 1072.0 309.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 135
-Position: 243.0 283.0
+Position: 1050.0 268.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 136
-Position: 276.0 275.0
+Position: 1022.0 210.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 137
-Position: 307.0 275.0
+Position: 984.0 198.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 138
-Position: 339.0 272.0
+Position: 935.0 194.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 139
-Position: 378.0 239.0
+Position: 901.0 209.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 140
-Position: 373.0 194.0
+Position: 864.0 213.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 141
-Position: 343.0 178.0
+Position: 800.0 228.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 142
-Position: 339.0 161.0
+Position: 763.0 233.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 143
-Position: 343.0 153.0
+Position: 710.0 255.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 144
-Position: 333.0 123.0
+Position: 645.0 272.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 145
-Position: 316.0 106.0
+Position: 572.0 302.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 146
-Position: 299.0 89.0
+Position: 565.0 340.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 147
-Position: 275.0 81.0
+Position: 525.0 380.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 148
-Position: 243.0 78.0
+Position: 439.0 363.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 149
-Position: 211.0 84.0
+Position: 426.0 327.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 150
-Position: 191.0 91.0
+Position: 409.0 307.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 151
-Position: 167.0 100.0
+Position: 333.0 279.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 152
-Position: 142.0 117.0
+Position: 303.0 283.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 153
-Position: 125.0 135.0
+Position: 272.0 268.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 154
-Position: 106.0 174.0
+Position: 242.0 221.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 155
-Position: 102.0 216.0
+Position: 236.0 194.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 156
-Position: 277.0 163.0
+Position: 240.0 157.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 157
-Position: 316.0 176.0
+Position: 270.0 129.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 158
-Position: 335.0 187.0
+Position: 324.0 127.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 159
-Position: 353.0 211.0
+Position: 327.0 185.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 160
-Position: 351.0 234.0
+Position: 343.0 235.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 161
-Position: 317.0 232.0
+Position: 349.0 269.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 162
-Position: 290.0 236.0
+Position: 358.0 305.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 163
-Position: 277.0 245.0
+Position: 342.0 328.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 164
-Position: 268.0 246.0
+Position: 376.0 394.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 165
-Position: 241.0 259.0
+Position: 436.0 414.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 166
-Position: 229.0 269.0
+Position: 622.0 471.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 167
-Position: 221.0 273.0
+Position: 710.0 504.0
 Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 Particle 168
-Position: 220.0 257.0
+Position: 855.0 531.0
 Velocity: 0.0 0.0
-
-Particle 169
-Position: 253.0 245.0
-Velocity: 0.0 0.0
-
-Particle 170
-Position: 253.0 231.0
-Velocity: 0.0 0.0
-
-Particle 171
-Position: 246.0 216.0
-Velocity: 0.0 0.0
-
-Particle 172
-Position: 246.0 177.0
-Velocity: 0.0 0.0
-
-Particle 173
-Position: 221.0 172.0
-Velocity: 0.0 0.0
-
-Particle 174
-Position: 181.0 185.0
-Velocity: 0.0 0.0
-
-Particle 175
-Position: 181.0 190.0
-Velocity: 0.0 0.0
-
-Particle 176
-Position: 165.0 191.0
-Velocity: 0.0 0.0
-
-Particle 177
-Position: 145.0 189.0
-Velocity: 0.0 0.0
-
-Particle 178
-Position: 315.0 207.0
-Velocity: 0.0 0.0
-
-Particle 179
-Position: 296.0 202.0
-Velocity: 0.0 0.0
-
-Particle 180
-Position: 290.0 194.0
-Velocity: 0.0 0.0
-
-Particle 181
-Position: 289.0 179.0
-Velocity: 0.0 0.0
-
-Particle 182
-Position: 297.0 167.0
-Velocity: 0.0 0.0
-
-Particle 183
-Position: 288.0 158.0
-Velocity: 0.0 0.0
-
-Particle 184
-Position: 278.0 151.0
-Velocity: 0.0 0.0
-
-Particle 185
-Position: 262.0 143.0
-Velocity: 0.0 0.0
-
-Particle 186
-Position: 248.0 137.0
-Velocity: 0.0 0.0
-
-Particle 187
-Position: 233.0 131.0
-Velocity: 0.0 0.0
-
-Particle 188
-Position: 217.0 128.0
-Velocity: 0.0 0.0
-
-Particle 189
-Position: 196.0 122.0
-Velocity: 0.0 0.0
+Mass: 20.0
+Radius: 2
 
 
