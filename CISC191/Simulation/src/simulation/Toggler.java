@@ -17,7 +17,7 @@
 *
 * Version: 2026-12-02
 */
-package src;
+package simulation;
 
 import javax.swing.Timer;
 

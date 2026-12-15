@@ -17,7 +17,7 @@
 *
 * Version: 2026-12-02
 */
-package src.buttons;
+package simulation.buttons;
 
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
@@ -28,7 +28,7 @@ import java.util.ArrayList;
 
 import javax.swing.JButton;
 
-import src.Particle;
+import simulation.Particle;
 
 /**
  * Purpose: The reponsibility of SaveButton is ...
@@ -52,7 +52,7 @@ public class SaveButton extends JButton
 	{
 		public void save() {
 			
-			File file = new File("src//src//Scenarios", "scenario" + ".txt"); //relative directory
+			File file = new File("src//simulation//scenarios", "scenario" + ".txt"); //relative directory
 			PrintWriter writer = null;
 			
 			try {

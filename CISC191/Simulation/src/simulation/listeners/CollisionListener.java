@@ -17,30 +17,31 @@
 *
 * Version: 2026-12-14
 */
-package src.listeners;
+package simulation.listeners;
 
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
-import src.Toggler;
+import simulation.Toggler;
 
 /**
- * Purpose: The reponsibility of AcclerationListener is ...
+ * Purpose: The reponsibility of CollisionListener is ...
  *
- * AcclerationListener is-a ...
- * AcclerationListener is ...
+ * CollisionListener is-a ...
+ * CollisionListener is ...
  */
-public class AcclerationListener implements ActionListener
-{		
-		Toggler toggler = null;
-		
-		public AcclerationListener(Toggler toggler) {
-			this.toggler = toggler;
-		}
-		@Override
-		public void actionPerformed(ActionEvent e)
-		{
-			toggler.toggleAccelerations();		
-		}
-		
+public class CollisionListener implements ActionListener
+{
+	
+	Toggler toggler = null;
+	
+	public CollisionListener(Toggler toggler) {
+		this.toggler = toggler;
 	}
+	@Override
+	public void actionPerformed(ActionEvent e)
+	{
+		toggler.toggleCollisions();		
+	}
+	
+}

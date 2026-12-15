@@ -17,7 +17,7 @@
 *
 * Version: 2026-12-02
 */
-package src.buttons;
+package simulation.buttons;
 
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
@@ -27,8 +27,8 @@ import java.util.Scanner;
 
 import javax.swing.JButton;
 
-import src.Particle;
-import src.VectorObject;
+import simulation.Particle;
+import simulation.VectorObject;
 
 /**
  * Purpose: The reponsibility of LoadButton is ...
@@ -51,7 +51,7 @@ public class LoadButton extends JButton
 	private class LoadListener implements ActionListener
 	{		
 		
-		File file = new File("src//src//Scenarios", "scenario" + ".txt");
+		File file = new File("src//simulation//scenarios", "scenario" + ".txt");
 		private ArrayList<Particle> newList = null;
 
 		@Override

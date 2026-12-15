@@ -1,4 +1,4 @@
-package src;
+package simulation;
 
 import java.awt.*;
 import java.util.ArrayList;
@@ -6,9 +6,8 @@ import java.util.ArrayList;
 
 import javax.swing.*;
 
-import src.buttons.*;
-
-import src.listeners.*;
+import simulation.buttons.*;
+import simulation.listeners.*;
 
 
 public class Viewer extends JFrame

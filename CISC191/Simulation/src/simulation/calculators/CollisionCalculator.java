@@ -17,14 +17,14 @@
 *
 * Version: 2026-12-04
 */
-package src.calculators;
+package simulation.calculators;
 
 import java.util.ArrayList;
 
-import src.Particle;
-import src.Toggler;
-import src.VectorObject;
-import src.Viewer;
+import simulation.Particle;
+import simulation.Toggler;
+import simulation.VectorObject;
+import simulation.Viewer;
 
 /**
  * Purpose: The reponsibility of CollisionCalculator is ...

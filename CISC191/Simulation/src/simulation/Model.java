@@ -1,9 +1,9 @@
-package src;
+package simulation;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.util.ArrayList;
 
-import src.calculators.*;
+import simulation.calculators.*;
 
 public class Model implements ActionListener //TIMER LISTENER
 {	

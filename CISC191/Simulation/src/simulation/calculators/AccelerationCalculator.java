@@ -17,12 +17,12 @@
 *
 * Version: 2026-12-04
 */
-package src.calculators;
+package simulation.calculators;
 
 import java.util.ArrayList;
 
-import src.Particle;
-import src.VectorObject;
+import simulation.Particle;
+import simulation.VectorObject;
 
 /**
  * Purpose: The reponsibility of AccelerationModel is ...

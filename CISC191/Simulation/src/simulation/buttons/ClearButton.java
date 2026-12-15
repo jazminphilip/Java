@@ -17,16 +17,16 @@
 *
 * Version: 2026-12-13
 */
-package src.buttons;
+package simulation.buttons;
 
 import java.util.ArrayList;
 
 import javax.swing.JButton;
 
+import simulation.Particle;
+
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
-
-import src.Particle;
 /**
  * Purpose: The reponsibility of ClearButton is ...
  *

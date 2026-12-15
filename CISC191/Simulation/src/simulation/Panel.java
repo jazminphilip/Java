@@ -17,7 +17,7 @@
 *
 * Version: 2026-11-11
 */
-package src;
+package simulation;
 import java.awt.*;
 import java.util.ArrayList;
 

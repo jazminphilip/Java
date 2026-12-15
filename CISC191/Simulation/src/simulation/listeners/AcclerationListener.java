@@ -15,49 +15,32 @@
 *
 * <<Add more references here>>
 *
-* Version: 2026-12-02
+* Version: 2026-12-14
 */
-package src.buttons;
+package simulation.listeners;
 
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
-import javax.swing.JButton;
-
-import src.Toggler;
+import simulation.Toggler;
 
 /**
- * Purpose: The reponsibility of PauseButton is ...
+ * Purpose: The reponsibility of AcclerationListener is ...
  *
- * PauseButton is-a ...
- * PauseButton is ...
+ * AcclerationListener is-a ...
+ * AcclerationListener is ...
  */
-public class PauseButton extends JButton
-{
-	Toggler clock = null;
-	PauseButton button = this;
-	String buttonText = "Play";
-
-	public PauseButton(Toggler clock) {
-		super();
-		this.setText(buttonText);
-		this.addActionListener(new PauseListener());
-		this.clock = clock;
-	}
-	
-
-	private class PauseListener implements ActionListener
-	{
+public class AcclerationListener implements ActionListener
+{		
+		Toggler toggler = null;
 		
+		public AcclerationListener(Toggler toggler) {
+			this.toggler = toggler;
+		}
 		@Override
 		public void actionPerformed(ActionEvent e)
 		{
-			clock.toggleTimer();
-			
-			buttonText = (buttonText.equals("Pause")) ? "Play" : "Pause";
-			
-			button.setText(buttonText);
-			}
+			toggler.toggleAccelerations();		
 		}
 		
 	}
