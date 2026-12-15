@@ -27,20 +27,21 @@ import javax.swing.Timer;
  * Clock is-a ...
  * Clock is ...
  */
-public class Clock extends Timer
+public class Toggler extends Timer
 {
-	private Model model;
-	private int fps;
+
+	private int fps = 15;
 	
 	private boolean isPaused = true;
+	private boolean allowCollisions = true;
+	private boolean allowAccelerations = true;
 	
-	public Clock(int fps, Model model) {
-		super(fps, model);
-		this.model = model;
-		this.fps = fps;
+	public Toggler(Model model) {
+		super(15, model);
+
 	}
 	
-	public void toggleState() {
+	public void toggleTimer() {
 		if(isPaused == true) {
 			isPaused = false;
 		}
@@ -49,8 +50,34 @@ public class Clock extends Timer
 		}
 	}
 	
+	public void toggleCollisions() {
+		if(allowCollisions == true) {
+			allowCollisions = false;
+		}
+		else {
+			allowCollisions = true;
+		}
+	}
+	
+	public void toggleAccelerations() {
+		if(allowAccelerations == true) {
+			allowAccelerations = false;
+		}
+		else {
+			allowAccelerations = true;
+		}
+	}
+	
 	public boolean isPaused() {
 		return isPaused;
+	}
+	
+	public boolean isCollideable() {
+		return allowCollisions;
+	}
+	
+	public boolean isAcceleratable() {
+		return allowAccelerations;
 	}
 	
 	public int getFPS() {

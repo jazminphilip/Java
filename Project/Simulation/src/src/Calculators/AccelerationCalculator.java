@@ -39,18 +39,21 @@ public class AccelerationCalculator
 		this.list = list;
 	}
 	
-	public void update() {
-		for(Particle p1 : list) {
-			p1.setAcceleration(new VectorObject());
-			for(Particle p2 : list) {
-				if(p1 != p2) {					
-					VectorObject force = getForce(p1,p2); //WHY IS THIS A PROBLEM!??!?!?! ohhhhh i forget to divide by mass
-					p1.setAcceleration(VectorObject.add(p1.getAcceleration(), force.scale(1 / p1.getMass())));					
+	public void update(boolean accelerate) {
+		if(accelerate == true) {
+			for(Particle p1 : list) {
+				p1.setAcceleration(new VectorObject());
+				for(Particle p2 : list) {
+					if(p1 != p2) {
+						
+						VectorObject force = getForce(p1,p2); //WHY IS THIS A PROBLEM!??!?!?! ohhhhh i forget to divide by mass
+						p1.setAcceleration(VectorObject.add(p1.getAcceleration(), force.scale(1 / p1.getMass())));					
+						
+						}
+					}
 				}
 			}
-			System.out.println(p1);
 		}
-	}
 	
 	public VectorObject getForce(Particle p1, Particle p2) {
 		

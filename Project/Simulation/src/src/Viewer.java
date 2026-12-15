@@ -50,12 +50,16 @@ public class Viewer extends JFrame
 	
 	JTextField radiusBox;
 	JTextField massBox;
+	JTextField velocityBox;
+	
+	JCheckBox toggleCollision;
+	JCheckBox toggleAcceleration;
 	
 	ClickListener clicker;
 	
-	Clock clock;	
+	Toggler clock;	
 	
-	public Viewer(ArrayList<Particle> list, Clock clock) {
+	public Viewer(ArrayList<Particle> list, Toggler clock) {
 		this.list = list;
 		
 		//THIS IS FOR THE OUTSIDE BOX
@@ -64,7 +68,6 @@ public class Viewer extends JFrame
 		Dimension minSize = new Dimension(1200,800);					
 		this.setMinimumSize(minSize);
 		
-		Dimension size = new Dimension(80, 30);
 		
 		this.clock = clock;
 		
@@ -85,11 +88,9 @@ public class Viewer extends JFrame
 		
 		radiusBox = new JTextField();
 		massBox = new JTextField();
+		velocityBox = new JTextField();
 		
-		new TextPrompt("Radius", radiusBox);
-		new TextPrompt("Mass", massBox);
-		
-		clicker.addBoxes(massBox, radiusBox);
+		clicker.addBoxes(massBox, radiusBox, velocityBox);
 		    
 		particlePanel.addMouseListener(clicker);
 		   
@@ -105,19 +106,51 @@ public class Viewer extends JFrame
 	    loadButton = new LoadButton(list);
 	    
 	    clearButton = new ClearButton(list);
+	    
+	    //THIS IS FOR TOGGLEABLE SYSTEM THINGS
+	    toggleCollision = new JCheckBox("Enable Collisions", true);
+	    toggleCollision.addActionListener(new CollisionListener(clock));
+	    
+	    toggleAcceleration = new JCheckBox("Enable Acceleration", true);
+	    toggleAcceleration.addActionListener(new AcclerationListener(clock));
 	   	    
 	    buttonPanel.setLayout(new FlowLayout());
 	    buttonPanel.setOpaque(false);
 	    
-	    JComponent array[] = {pauseButton, saveButton, loadButton, clearButton, massBox, radiusBox};
+	    JComponent buttons[] = {pauseButton, saveButton, loadButton, clearButton};
+	    JComponent boxes[] = {massBox, radiusBox, velocityBox};
+	    JComponent toggles[] = {toggleCollision, toggleAcceleration};
+	    
+	    
+	    //THIS IS FOR ALLOWING COLLISIONS AND ACCELERATIONS
 	    
 	    //superclass for everything
-	    for(JComponent component : array) {
-	    	component.setMaximumSize(size);
-	    	component.setMinimumSize(size);
-	    	component.setPreferredSize(size);
-	    	buttonPanel.add(component);
+	    
+	    Dimension size = new Dimension(80, 30);
+	    
+	    //these are handled by the button classes
+	    for(JComponent button : buttons) {
+	    	button.setMaximumSize(size);
+	    	button.setMinimumSize(size);
+	    	button.setPreferredSize(size);
+	    	buttonPanel.add(button);
 	    }
+	    
+	    //these are handles by the click handler
+	    for(JComponent box : boxes) {
+	    	box.setMaximumSize(size);
+	    	box.setMinimumSize(size);
+	    	box.setPreferredSize(size);
+	    	buttonPanel.add(box);
+	    }
+	    
+	    //this is handled by the respective listeners and toggler
+	    for(JComponent toggle : toggles) {
+	    	buttonPanel.add(toggle);
+	    }
+	    
+	    
+	    
 	    
 	    //THIS IS WHERE I ADD EVERYTHING TO THE PANEL SO IT CAN BE SEEN	    
 	    
@@ -133,6 +166,6 @@ public class Viewer extends JFrame
 		this.list = list;
 	}
 	
-
+	
 
 }

@@ -21,10 +21,8 @@ package src.Calculators;
 
 import java.util.ArrayList;
 
-import javax.swing.Timer;
-
-import src.Clock;
 import src.Particle;
+import src.Toggler;
 import src.VectorObject;
 import src.Viewer;
 
@@ -38,29 +36,31 @@ public class CollisionCalculator
 {
 	private final ArrayList<Particle> list;
 	private final Viewer viewer;
-	private final Clock clock;
 	private final double dt;
+
 	
-	public CollisionCalculator(ArrayList<Particle> list, Clock clock, Viewer viewer) {
+	public CollisionCalculator(ArrayList<Particle> list, Toggler clock, Viewer viewer) {
 		this.list = list;
 		this.viewer = viewer;		
-		this.clock = clock;
 		this.dt = clock.getFPS() * .01;
 	}
 	
-	public void update() {
+	public void update(boolean collide) {
 		for(Particle p : list) {
 			updateWallCollision(p);
 		}
 		
-		for(Particle p1 : list) {
-			for(Particle p2 : list) {
-				if(p1 != p2) {
-					updateParticleCollision(p1, p2);
+		if(collide == true) {	
+			for(Particle p1 : list) {
+				for(Particle p2 : list) {
+					if(p1 != p2) {
+						updateParticleCollision(p1, p2);
+					}
 				}
 			}
 		}
-	}	
+	}
+		
 	
 	public void updateWallCollision(Particle p) {
 
@@ -84,7 +84,7 @@ public class CollisionCalculator
 		//RIGHT
 			double right = width - radius;
 			if(Sx >= right && Vx > 0) {
-				double nextDistance = Sx - width + radius;
+				double nextDistance = Sx - right;
 			
 				Vx = Vx * -1;
 				Sx = right - nextDistance;
@@ -132,7 +132,6 @@ public class CollisionCalculator
 		
 		VectorObject predictedLength = VectorObject.add(p2predicted, p1predicted.scale(-1));
 		VectorObject currentLength = VectorObject.add(p2current, p1current.scale(-1));
-
 				
 		//if they will phase into one another
 		if(predictedLength.getMagnitude() < p1.getRadius() + p2.getRadius()) {
