@@ -1,5 +1,6 @@
 package simulation.calculators;
 
+
 import java.util.ArrayList;
 
 import simulation.Particle;
@@ -15,27 +16,23 @@ import simulation.Viewer;
  */
 public class CollisionCalculator
 {
-	private final ArrayList<Particle> list;
-	private final Viewer viewer;
-	private final double dt;
 
-	
-	public CollisionCalculator(ArrayList<Particle> list, Toggler toggler, Viewer viewer) {
-		this.list = list;
-		this.viewer = viewer;		
-		this.dt = toggler.getFPS() * .01;
+	public CollisionCalculator() {
+
 	}
 	
-	public void update(boolean collide) {
+	public void update(ArrayList<Particle> list, boolean b, int h, int w, double FPS) {
+		
+		double dt = 1000/FPS * .001; //THIS NEEDS TO BE PRETTY SMALL TO MAKE IT GOOD
 		for(Particle p : list) {
-			updateWallCollision(p);
+			updateWallCollision(p, h, w, dt);
 		}
 		
-		if(collide == true) {	
+		if(b == true) {	
 			for(Particle p1 : list) {
 				for(Particle p2 : list) {
 					if(p1 != p2) {
-						updateParticleCollision(p1, p2);
+						updateParticleCollision(p1, p2, dt);
 					}
 				}
 			}
@@ -43,7 +40,7 @@ public class CollisionCalculator
 	}
 		
 	
-	public void updateWallCollision(Particle p) {
+	public void updateWallCollision(Particle p, int h, int w, double dt) {
 
 		double Vx = p.getVelocity().getx();
 		double Vy = p.getVelocity().gety();
@@ -51,8 +48,8 @@ public class CollisionCalculator
 		double Ax = p.getAcceleration().getx();
 		double Ay = p.getAcceleration().gety();
 		
-		int height = viewer.getHeight();
-		int width = viewer.getWidth();
+		int height = h;
+		int width = w;
 		int radius = p.getRadius();
 		
 		if(p.isUpdatable() == true) {
@@ -104,7 +101,7 @@ public class CollisionCalculator
 	}
 		
 	
-	public void updateParticleCollision(Particle p1, Particle p2) {
+	public void updateParticleCollision(Particle p1, Particle p2, double dt) {
 		VectorObject p1predicted = VectorObject.add(p1.getPosition(), p1.getVelocity().scale(dt));
 		VectorObject p2predicted = VectorObject.add(p2.getPosition(), p2.getVelocity().scale(dt));
 		

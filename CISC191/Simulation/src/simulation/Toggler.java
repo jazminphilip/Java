@@ -11,14 +11,14 @@ import javax.swing.Timer;
 public class Toggler extends Timer
 {
 
-	private int fps = 15;
+	private int fps = 10;
 	
 	private boolean isPaused = true;
 	private boolean allowCollisions = true;
 	private boolean allowAccelerations = true;
 	
 	public Toggler(Model model) {
-		super(15, model);
+		super(10, model);
 
 	}
 	
@@ -64,6 +64,7 @@ public class Toggler extends Timer
 	public int getFPS() {
 		return fps;
 	}
+	
 	
 	public void pause() {
 		this.stop();

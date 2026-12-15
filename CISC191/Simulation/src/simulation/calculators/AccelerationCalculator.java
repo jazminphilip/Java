@@ -14,13 +14,11 @@ import simulation.VectorObject;
 public class AccelerationCalculator
 {
 	private final double gravitationalConstant = 100;
-	private final ArrayList<Particle> list; //this is a reference 
 	
-	public AccelerationCalculator(ArrayList<Particle> list) {
-		this.list = list;
+	public AccelerationCalculator() {
 	}
 	
-	public void update(boolean accelerate) {
+	public void update(ArrayList<Particle> list, boolean accelerate) {
 		if(accelerate == true) {
 			for(Particle p1 : list) {
 				p1.setAcceleration(new VectorObject());
