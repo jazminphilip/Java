@@ -12,7 +12,7 @@ public class Model implements ActionListener //TIMER LISTENER
 	AccelerationCalculator accelerationCalculator;
 	CollisionCalculator collisionCalculator;
 	
-	private Toggler clock;
+	private Toggler toggler;
 
 	
 	public ArrayList<Particle> getList() {
@@ -22,9 +22,9 @@ public class Model implements ActionListener //TIMER LISTENER
 
 	
 	public void updateState() {
-		if(clock.isPaused() == false) {
-				accelerationCalculator.update(clock.isAcceleratable());
-				collisionCalculator.update(clock.isCollideable());
+		if(toggler.isPaused() == false) {
+				accelerationCalculator.update(toggler.isAcceleratable());
+				collisionCalculator.update(toggler.isCollideable());
 		}
 		viewer.repaint();
 	}
@@ -33,14 +33,14 @@ public class Model implements ActionListener //TIMER LISTENER
 	
 	public Model() {
 		//number of frames per second
-		clock = new Toggler(this); //i should move this to the model class? no to the pause timer play class thing
-		this.viewer = new Viewer(list, clock);
+		toggler = new Toggler(this); //i should move this to the model class? no to the pause timer play class thing
+		this.viewer = new Viewer(list, toggler);
 
 		
-		clock.start();
+		toggler.start();
 		
 		accelerationCalculator = new AccelerationCalculator(list);
-		collisionCalculator = new CollisionCalculator(list, clock, viewer);
+		collisionCalculator = new CollisionCalculator(list, toggler, viewer);
 	}
 	
 	@Override

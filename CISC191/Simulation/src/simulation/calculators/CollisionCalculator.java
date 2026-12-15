@@ -1,22 +1,3 @@
-/**
-* Lead Author(s):
-* @author jazmi; student ID
-* @author Full name; student ID
-* <<Add additional lead authors here>>
-*
-* Other Contributors:
-* Full name; student ID or contact information if not in class
-* <<Add additional contributors (mentors, tutors, friends) here, with contact information>>
-*
-* References:
-* Morelli, R., & Walde, R. (2016).
-* Java, Java, Java: Object-Oriented Problem Solving
-* https://open.umn.edu/opentextbooks/textbooks/java-java-java-object-oriented-problem-solving
-*
-* <<Add more references here>>
-*
-* Version: 2026-12-04
-*/
 package simulation.calculators;
 
 import java.util.ArrayList;
@@ -39,10 +20,10 @@ public class CollisionCalculator
 	private final double dt;
 
 	
-	public CollisionCalculator(ArrayList<Particle> list, Toggler clock, Viewer viewer) {
+	public CollisionCalculator(ArrayList<Particle> list, Toggler toggler, Viewer viewer) {
 		this.list = list;
 		this.viewer = viewer;		
-		this.dt = clock.getFPS() * .01;
+		this.dt = toggler.getFPS() * .01;
 	}
 	
 	public void update(boolean collide) {

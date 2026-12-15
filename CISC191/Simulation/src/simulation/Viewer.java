@@ -28,9 +28,9 @@ public class Viewer extends JFrame
 	
 	ClickListener clicker;
 	
-	Toggler clock;	
+	Toggler toggler;	
 	
-	public Viewer(ArrayList<Particle> list, Toggler clock) {
+	public Viewer(ArrayList<Particle> list, Toggler toggler) {
 		this.list = list;
 		
 		//THIS IS FOR THE OUTSIDE BOX
@@ -40,7 +40,7 @@ public class Viewer extends JFrame
 		this.setMinimumSize(minSize);
 		
 		
-		this.clock = clock;
+		this.toggler = toggler;
 		
 		Panel particlePanel = new Panel(list); //this is what is shown	
 		
@@ -70,7 +70,7 @@ public class Viewer extends JFrame
 		
 		JPanel buttonPanel = new JPanel();
 		    
-		pauseButton = new PauseButton(clock);
+		pauseButton = new PauseButton(toggler);
 		
 	    saveButton = new SaveButton(list);
 	    
@@ -80,10 +80,10 @@ public class Viewer extends JFrame
 	    
 	    //THIS IS FOR TOGGLEABLE SYSTEM THINGS
 	    toggleCollision = new JCheckBox("Enable Collisions", true);
-	    toggleCollision.addActionListener(new CollisionListener(clock));
+	    toggleCollision.addActionListener(new CollisionListener(toggler));
 	    
 	    toggleAcceleration = new JCheckBox("Enable Acceleration", true);
-	    toggleAcceleration.addActionListener(new AcclerationListener(clock));
+	    toggleAcceleration.addActionListener(new AcclerationListener(toggler));
 	   	    
 	    buttonPanel.setLayout(new FlowLayout());
 	    buttonPanel.setOpaque(false);
