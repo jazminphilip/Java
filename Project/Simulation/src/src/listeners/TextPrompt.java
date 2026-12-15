@@ -1,4 +1,4 @@
-package src.Listeners;
+package src.listeners;
 
 import java.awt.BorderLayout;
 import java.awt.Color;

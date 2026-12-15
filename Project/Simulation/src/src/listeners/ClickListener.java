@@ -1,4 +1,4 @@
-package src.Listeners;
+package src.listeners;
 
 import java.awt.event.MouseEvent;
 import java.awt.event.MouseListener;
@@ -8,7 +8,6 @@ import javax.swing.JTextField;
 
 import src.Particle;
 import src.VectorObject;
-import src.Viewer;
 
 public class ClickListener implements MouseListener
 {

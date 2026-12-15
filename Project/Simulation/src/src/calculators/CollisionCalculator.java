@@ -17,7 +17,7 @@
 *
 * Version: 2026-12-04
 */
-package src.Calculators;
+package src.calculators;
 
 import java.util.ArrayList;
 

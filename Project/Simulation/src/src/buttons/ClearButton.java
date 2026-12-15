@@ -15,32 +15,41 @@
 *
 * <<Add more references here>>
 *
-* Version: 2026-12-14
+* Version: 2026-12-13
 */
-package src.Listeners;
+package src.buttons;
+
+import java.util.ArrayList;
+
+import javax.swing.JButton;
 
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
-import src.Toggler;
-
+import src.Particle;
 /**
- * Purpose: The reponsibility of AcclerationListener is ...
+ * Purpose: The reponsibility of ClearButton is ...
  *
- * AcclerationListener is-a ...
- * AcclerationListener is ...
+ * ClearButton is-a ...
+ * ClearButton is ...
  */
-public class AcclerationListener implements ActionListener
-{		
-		Toggler toggler = null;
-		
-		public AcclerationListener(Toggler toggler) {
-			this.toggler = toggler;
-		}
-		@Override
-		public void actionPerformed(ActionEvent e)
-		{
-			toggler.toggleAccelerations();		
-		}
-		
+public class ClearButton extends JButton
+{
+	
+	ArrayList<Particle> list = null;
+	private final String buttonText = "Clear";
+	
+	public ClearButton(ArrayList<Particle> list) {
+		this.list = list;
+		this.setText(buttonText);
+		this.addActionListener(new ClearListener());
 	}
+	
+	private class ClearListener implements ActionListener {
+		
+		@Override
+		public void actionPerformed(ActionEvent e) {
+			list.clear();			
+		}	
+	}	
+}

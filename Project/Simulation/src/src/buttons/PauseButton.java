@@ -17,7 +17,7 @@
 *
 * Version: 2026-12-02
 */
-package src.Buttons;
+package src.buttons;
 
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
