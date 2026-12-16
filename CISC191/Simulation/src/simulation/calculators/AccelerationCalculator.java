@@ -36,11 +36,18 @@ public class AccelerationCalculator
 				for(Particle p2 : list) {
 					if(p1 != p2 && p1.getPosition() != p2.getPosition()) {
 					
-						
+						try {
 						VectorObject force = getForce(p1,p2); //WHY IS THIS A PROBLEM!??!?!?! ohhhhh i forget to divide by mass
+						
+						double scaleFactor = 1 / p1.getMass();
+						
+						p1.setAcceleration(VectorObject.add(p1.getAcceleration(), force.scale(scaleFactor)));
 
-						p1.setAcceleration(VectorObject.add(p1.getAcceleration(), force.scale(1 / p1.getMass())));	
-														
+						
+						}
+						catch(Exception e) {
+							
+						}
 						
 						}
 					}
@@ -62,6 +69,8 @@ public class AccelerationCalculator
 			return new VectorObject(0, 0);   // if they are in the same spot, no change
 		}
 		
+		
+		
 		VectorObject direction = new VectorObject(getDistanceVector(p1, p2));
 		
 		double r = direction.getMagnitude();
@@ -70,6 +79,7 @@ public class AccelerationCalculator
 		
 			double magnitude = p1.getMass() * p2.getMass() * gravitationalConstant / (r * r + 10);
 		
+			
 			return direction.getUnit().scale(magnitude);
 		}
 	

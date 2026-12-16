@@ -21,7 +21,7 @@ public class ClickListener implements MouseListener
 {
 	private ArrayList<Particle> list;
 	
-	private Double radius = 10.0;
+	private Double radius = 5.0;
 	private Double mass = 10.0;
 	private Double velocity = 50.0;
 	
@@ -63,6 +63,25 @@ public class ClickListener implements MouseListener
 	int yTarget;
 	
 	/**
+	 * User defined Exception for invalid inputs into the text boxes
+	 */
+	private class InvalidInput extends Exception {
+		/**
+		 * 
+		 */
+		private static final long serialVersionUID = 1L;
+
+		/**
+		 * Creates the Exception
+		 *
+		 * @param input from textbox
+		 */
+		private InvalidInput(String input) {
+			super("Invalid Input: " + input);
+		}
+		
+	}
+	/**
 	 * Reads the text boxes. An invalid entry is reset to the last valid value.
 	 *
 	 * @param click the mouse event
@@ -72,14 +91,26 @@ public class ClickListener implements MouseListener
 	{		
 		
 		//THIS IS FOR PARTICLE CHANGES
+		//Exceptions in case that the input is actually a string instead
 		try {
-			mass = Double.parseDouble(massBox.getText());
+			if(Double.parseDouble(massBox.getText()) <= 0){
+				throw new InvalidInput(massBox.getText());
+			}
+			
+			else {
+				mass = Double.parseDouble(massBox.getText());
+			}
+			
 		}
 		catch(Exception e) {
+			
 			massBox.setText(mass.toString());
 		}
 		
 		try {
+			if(Double.parseDouble(radiusBox.getText()) <= 0){
+				throw new InvalidInput(radiusBox.getText());
+			}
 			radius = Double.parseDouble(radiusBox.getText());
 		}
 		catch(Exception e) {
@@ -133,6 +164,7 @@ public class ClickListener implements MouseListener
 		
 		
 		p.setRadius(radius.intValue());
+		
 		p.setMass(mass);
 		
 		list.add(p);
