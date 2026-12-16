@@ -4,23 +4,35 @@ package simulation.calculators;
 import java.util.ArrayList;
 
 import simulation.Particle;
-import simulation.Toggler;
 import simulation.VectorObject;
-import simulation.Viewer;
 
 /**
- * Purpose: The reponsibility of CollisionCalculator is ...
+ * Moves particles and handles bouncing off walls and each other.
  *
- * CollisionCalculator is-a ...
- * CollisionCalculator is ...
+ * IS-A: Object
+ * HAS-A: no fields
+ *
+ * @author Philip Jazmin
  */
 public class CollisionCalculator
 {
 
+	/**
+	 * Creates the calculator.
+	 */
 	public CollisionCalculator() {
 
 	}
 	
+	/**
+	 * Moves all particles one time step and resolves collisions.
+	 *
+	 * @param list the particles to update
+	 * @param b true to collide particles with each other
+	 * @param h the window height
+	 * @param w the window width
+	 * @param FPS frames per second, used to find the time step
+	 */
 	public void update(ArrayList<Particle> list, boolean b, int h, int w, double FPS) {
 		
 		double dt = 1000/FPS * .001; //THIS NEEDS TO BE PRETTY SMALL TO MAKE IT GOOD
@@ -40,6 +52,14 @@ public class CollisionCalculator
 	}
 		
 	
+	/**
+	 * Applies acceleration and velocity to a particle and bounces it off the walls.
+	 *
+	 * @param p the particle to move
+	 * @param h the window height
+	 * @param w the window width
+	 * @param dt the time step in seconds
+	 */
 	public void updateWallCollision(Particle p, int h, int w, double dt) {
 
 		double Vx = p.getVelocity().getx();
@@ -60,7 +80,7 @@ public class CollisionCalculator
 		double Sy = p.getPosition().gety() + Vy * dt;
 			
 		//RIGHT
-			double right = width - radius;
+			double right = width - 3 * radius;
 			if(Sx >= right && Vx > 0) {
 				double nextDistance = Sx - right;
 			
@@ -78,7 +98,7 @@ public class CollisionCalculator
 
 		
 		//DOWN
-			double down = height - radius;
+			double down = height - 3 * radius;
 			if(Sy >= down && Vy > 0) {
 				double nextDistance = Sy - down;
 				Vy = Vy * -1;
@@ -101,6 +121,14 @@ public class CollisionCalculator
 	}
 		
 	
+	/**
+	 * Performs an elastic collision if two particles are about to overlap, and
+	 * pushes apart particles that already overlap.
+	 *
+	 * @param p1 the first particle
+	 * @param p2 the second particle
+	 * @param dt the time step in seconds
+	 */
 	public void updateParticleCollision(Particle p1, Particle p2, double dt) {
 		VectorObject p1predicted = VectorObject.add(p1.getPosition(), p1.getVelocity().scale(dt));
 		VectorObject p2predicted = VectorObject.add(p2.getPosition(), p2.getVelocity().scale(dt));

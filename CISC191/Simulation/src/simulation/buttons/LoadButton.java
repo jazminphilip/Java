@@ -12,17 +12,23 @@ import simulation.Particle;
 import simulation.VectorObject;
 
 /**
- * Purpose: The reponsibility of LoadButton is ...
+ * Loads particles from scenario.txt.
  *
- * LoadButton is-a ...
- * LoadButton is ...
+ * IS-A: JButton
+ * HAS-A: ArrayList of many Particles, LoadListener
+ *
+ * @author Philip Jazmin
  */
-
 public class LoadButton extends JButton
 {
 	private String buttonText = "Load";
 	private ArrayList<Particle> list;
 	
+	/**
+	 * Creates the button.
+	 *
+	 * @param list the particles it works on
+	 */
 	public LoadButton(ArrayList<Particle> list) {
 		super();
 		this.setText(buttonText);
@@ -30,12 +36,24 @@ public class LoadButton extends JButton
 		this.list = list;
 	}
 	
+	/**
+	 * Handles clicks on the LoadButton.
+	 *
+	 * IS-A: ActionListener
+	 * HAS-A: File, ArrayList of newly loaded Particles
+	 */
 	private class LoadListener implements ActionListener
 	{		
 		
 		File file = new File("src//simulation//scenarios", "scenario" + ".txt");
 		private ArrayList<Particle> newList = null;
 
+		/**
+		 * Replaces the current particles with those in the file. If reading fails,
+		 * the list is replaced with whatever was read before the error.
+		 *
+		 * @param e the button click event
+		 */
 		@Override
 		public void actionPerformed(ActionEvent e)
 		{
@@ -90,7 +108,7 @@ public class LoadButton extends JButton
 			finally {
 				list.clear();
 				list.addAll(newList); //changes the references
-										//newList memory is reallocated automatically?
+										//newList memory is reallocated
 				if(scnr != null) {
 					scnr.close();
 				}

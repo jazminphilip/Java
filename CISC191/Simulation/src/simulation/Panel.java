@@ -5,19 +5,31 @@ import java.util.ArrayList;
 import javax.swing.*;
 
 /**
- * Purpose: The reponsibility of Panel is ...
+ * Draws the particles.
  *
- * Panel is-a ...
- * Panel is ...
+ * IS-A: JPanel
+ * HAS-A: ArrayList of many Particles
+ *
+ * @author Philip Jazmin
  */
 public class Panel extends JPanel //paintComponent was used
 {
-	ArrayList<Particle> list;
+	private ArrayList<Particle> list;
 	
+	/**
+	 * Creates a panel that draws the given particles.
+	 *
+	 * @param list the particles to draw
+	 */
 	public Panel(ArrayList<Particle> list) {
 		this.list = list;
 	}
 	
+	/**
+	 * Draws each particle as a black circle.
+	 *
+	 * @param g the graphics context to draw with
+	 */
 	public void paintComponent(Graphics g) {
 		super.paintComponent(g);
 		g.setColor(Color.BLACK);

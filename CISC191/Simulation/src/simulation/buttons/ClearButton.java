@@ -9,25 +9,43 @@ import simulation.Particle;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 /**
- * Purpose: The reponsibility of ClearButton is ...
+ * Removes all particles.
  *
- * ClearButton is-a ...
- * ClearButton is ...
+ * IS-A: JButton
+ * HAS-A: ArrayList of many Particles, ClearListener
+ *
+ * @author Philip Jazmin
  */
 public class ClearButton extends JButton
 {
 	
-	ArrayList<Particle> list = null;
-	private final String buttonText = "Clear";
+	private ArrayList<Particle> list = null;
+	private String buttonText = "Clear";
 	
+	/**
+	 * Creates the button.
+	 *
+	 * @param list the particles it works on
+	 */
 	public ClearButton(ArrayList<Particle> list) {
 		this.list = list;
 		this.setText(buttonText);
 		this.addActionListener(new ClearListener());
 	}
 	
+	/**
+	 * Handles clicks on the ClearButton.
+	 *
+	 * IS-A: ActionListener
+	 * HAS-A: nothing of its own (uses the button's list)
+	 */
 	private class ClearListener implements ActionListener {
 		
+		/**
+		 * Clears the particle list.
+		 *
+		 * @param e the button click event
+		 */
 		@Override
 		public void actionPerformed(ActionEvent e) {
 			list.clear();			

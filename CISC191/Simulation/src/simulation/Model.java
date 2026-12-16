@@ -6,20 +6,15 @@ import java.util.ArrayList;
 import simulation.calculators.*;
 
 
-/*
- * Author: 
- * Philip Jazmin
- * 
- * Purpose: 
- * The purpose of Model is to reconcile shared fields between Calculators, Viewer,
- * and Toggler and to update the viewer so that particles are shown
- * 
- * IS-A: 
- * ActionListener
- * 
- * HAS-A: 
- * AccelerationCalculator, CollisionCalculator, Toggler, ArrayList with many Particles
- * 
+/**
+ * Holds the data shared by the calculators, viewer and toggler, and updates
+ * the particles and screen on every timer tick.
+ *
+ * IS-A: ActionListener
+ * HAS-A: AccelerationCalculator, CollisionCalculator, Toggler, Viewer,
+ * ArrayList of many Particles
+ *
+ * @author Philip Jazmin
  */
 public class Model implements ActionListener
 {	
@@ -31,14 +26,18 @@ public class Model implements ActionListener
 	private Viewer viewer;
 
 	
-	//Constructor
+	/**
+	 * Gets the particles in the simulation.
+	 *
+	 * @return the shared list of particles
+	 */
 	public ArrayList<Particle> getList() {
 		return list;
 	}
 	
 
 	/**
-	 * 
+	 * Advances the simulation one step (unless paused) and repaints the viewer.
 	 */
 	public void updateState() {
 		if(toggler.isPaused() == false) {
@@ -48,6 +47,10 @@ public class Model implements ActionListener
 		viewer.repaint();
 	}
 	
+	/**
+	 * Creates the toggler, viewer and calculators and starts the timer.
+	 * The simulation begins paused.
+	 */
 	public Model() {
 		toggler = new Toggler(this); 
 		this.viewer = new Viewer(list, toggler);
@@ -58,6 +61,11 @@ public class Model implements ActionListener
 		collisionCalculator = new CollisionCalculator();
 	}
 	
+	/**
+	 * Updates the state on every timer tick.
+	 *
+	 * @param e the event fired by the timer
+	 */
 	@Override
 	public void actionPerformed(ActionEvent e)
 	{
@@ -65,6 +73,11 @@ public class Model implements ActionListener
 		updateState(); 
 	}
 	
+	/**
+	 * Starts the simulation.
+	 *
+	 * @param args not used
+	 */
 	public static void main(String[] args)
 	{
 		new Model();

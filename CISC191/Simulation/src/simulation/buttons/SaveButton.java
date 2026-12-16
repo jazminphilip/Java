@@ -12,16 +12,23 @@ import javax.swing.JButton;
 import simulation.Particle;
 
 /**
- * Purpose: The reponsibility of SaveButton is ...
+ * Saves the particles to scenario.txt.
  *
- * SaveButton is-a ...
- * SaveButton is ...
+ * IS-A: JButton
+ * HAS-A: ArrayList of many Particles, SaveListener
+ *
+ * @author Philip Jazmin
  */
 public class SaveButton extends JButton
 {
-	private final ArrayList<Particle> list;
-	private final String buttonText = "Save";
+	private ArrayList<Particle> list;
+	private String buttonText = "Save";
 	
+	/**
+	 * Creates the button.
+	 *
+	 * @param list the particles it works on
+	 */
 	public SaveButton(ArrayList<Particle> list) {
 		super();
 		this.list = list;
@@ -29,8 +36,17 @@ public class SaveButton extends JButton
 		this.addActionListener(new SaveListener());
 	}
 	
+	/**
+	 * Handles clicks on the SaveButton.
+	 *
+	 * <p><b>IS-A:</b> ActionListener
+	 * <p><b>HAS-A:</b> nothing of its own (uses the button's list)
+	 */
 	private class SaveListener implements ActionListener
 	{
+		/**
+		 * Writes every particle to the scenario file, overwriting it.
+		 */
 		public void save() {
 			
 			File file = new File("src//simulation//scenarios", "scenario" + ".txt"); //relative directory
@@ -65,6 +81,11 @@ public class SaveButton extends JButton
 			}
 		}
 
+		/**
+		 * Saves when clicked.
+		 *
+		 * @param e the button click event
+		 */
 		@Override
 		public void actionPerformed(ActionEvent e)
 		{

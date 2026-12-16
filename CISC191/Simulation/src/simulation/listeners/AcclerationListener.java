@@ -6,18 +6,30 @@ import java.awt.event.ActionListener;
 import simulation.Toggler;
 
 /**
- * Purpose: The reponsibility of AcclerationListener is ...
+ * Responds to the acceleration checkbox.
  *
- * AcclerationListener is-a ...
- * AcclerationListener is ...
+ * IS-A: ActionListener
+ * HAS-A: Toggler
+ *
+ * @author Philip Jazmin
  */
 public class AcclerationListener implements ActionListener
 {		
-		Toggler toggler = null;
+	private Toggler toggler = null;
 		
+		/**
+		 * Creates the listener.
+		 *
+		 * @param toggler the settings to change
+		 */
 		public AcclerationListener(Toggler toggler) {
 			this.toggler = toggler;
 		}
+		/**
+		 * Turns acceleration on or off.
+		 *
+		 * @param e the checkbox event
+		 */
 		@Override
 		public void actionPerformed(ActionEvent e)
 		{

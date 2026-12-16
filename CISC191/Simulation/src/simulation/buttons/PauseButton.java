@@ -8,17 +8,24 @@ import javax.swing.JButton;
 import simulation.Toggler;
 
 /**
- * Purpose: The reponsibility of PauseButton is ...
+ * Plays and pauses the simulation.
  *
- * PauseButton is-a ...
- * PauseButton is ...
+ * IS-A: JButton
+ * HAS-A: Toggler, PauseListener
+ *
+ * @author Philip Jazmin
  */
 public class PauseButton extends JButton
 {
-	Toggler toggler = null;
-	PauseButton button = this;
-	String buttonText = "Play";
+	private Toggler toggler = null;
+	private PauseButton button = this;
+	private String buttonText = "Play";
 
+	/**
+	 * Creates the button, labeled Play.
+	 *
+	 * @param toggler the clock to pause and resume
+	 */
 	public PauseButton(Toggler toggler) {
 		super();
 		this.setText(buttonText);
@@ -27,9 +34,20 @@ public class PauseButton extends JButton
 	}
 	
 
+	/**
+	 * Handles clicks on the PauseButton.
+	 *
+	 * IS-A: ActionListener
+	 * HAS-A: nothing of its own (uses the button's Toggler)
+	 */
 	private class PauseListener implements ActionListener
 	{
 		
+		/**
+		 * Toggles the simulation and switches the label between Play and Pause.
+		 *
+		 * @param e the button click event
+		 */
 		@Override
 		public void actionPerformed(ActionEvent e)
 		{

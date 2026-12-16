@@ -6,19 +6,31 @@ import java.awt.event.ActionListener;
 import simulation.Toggler;
 
 /**
- * Purpose: The reponsibility of CollisionListener is ...
+ * Responds to the collisions checkbox.
  *
- * CollisionListener is-a ...
- * CollisionListener is ...
+ * IS-A:ActionListener
+ * HAS-A: Toggler
+ *
+ * @author Philip Jazmin
  */
 public class CollisionListener implements ActionListener
 {
 	
-	Toggler toggler = null;
+	private Toggler toggler = null;
 	
+	/**
+	 * Creates the listener.
+	 *
+	 * @param toggler the settings to change
+	 */
 	public CollisionListener(Toggler toggler) {
 		this.toggler = toggler;
 	}
+	/**
+	 * Turns collisions on or off.
+	 *
+	 * @param e the checkbox event
+	 */
 	@Override
 	public void actionPerformed(ActionEvent e)
 	{

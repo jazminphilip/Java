@@ -6,18 +6,29 @@ import simulation.Particle;
 import simulation.VectorObject;
 
 /**
- * Purpose: The reponsibility of AccelerationModel is ...
+ * Calculates the gravity-like acceleration between particles.
  *
- * AccelerationModel is-a ...
- * AccelerationModel is ...
+ * IS-A: Object
+ * HAS-A: no object fields, only the gravitational constant
+ *
+ * @author Philip Jazmin
  */
 public class AccelerationCalculator
 {
 	private final double gravitationalConstant = 100;
 	
+	/**
+	 * Creates the calculator.
+	 */
 	public AccelerationCalculator() {
 	}
 	
+	/**
+	 * Recalculates every particle's acceleration.
+	 *
+	 * @param list the particles to update
+	 * @param accelerate if false, accelerations are left unchanged
+	 */
 	public void update(ArrayList<Particle> list, boolean accelerate) {
 		if(accelerate == true) {
 			for(Particle p1 : list) {
@@ -34,6 +45,13 @@ public class AccelerationCalculator
 			}
 		}
 	
+	/**
+	 * Calculates the pull on p1 from p2.
+	 *
+	 * @param p1 the particle being pulled
+	 * @param p2 the particle pulling
+	 * @return the force vector pointing from p1 to p2
+	 */
 	public VectorObject getForce(Particle p1, Particle p2) {
 		
 		VectorObject direction = new VectorObject(getDistanceVector(p1, p2));
@@ -47,6 +65,13 @@ public class AccelerationCalculator
 		return direction.getUnit().scale(magnitude);
 	}
 	
+	/**
+	 * Gets the vector from p1 to p2.
+	 *
+	 * @param p1 the starting particle
+	 * @param p2 the ending particle
+	 * @return p2's position minus p1's position
+	 */
 	public VectorObject getDistanceVector(Particle p1, Particle p2) {
 		VectorObject v1 = new VectorObject(p1.getPosition());
 		VectorObject v2 = new VectorObject(p2.getPosition()); 

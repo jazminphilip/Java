@@ -10,28 +10,39 @@ import simulation.buttons.*;
 import simulation.listeners.*;
 
 
+/**
+ * The main window, with the drawing area, buttons, input boxes and checkboxes.
+ *
+ * IS-A: JFrame
+ * HAS-A: PauseButton, SaveButton, LoadButton,
+ * ClearButton, three JTextFields, two JCheckBoxes, ClickListener
+ *
+ * @author Philip Jazmin
+ */
 public class Viewer extends JFrame
 {
-	ArrayList<Particle> list;
+
+	private PauseButton pauseButton;
+	private SaveButton saveButton;
+	private LoadButton loadButton;
+	private ClearButton clearButton;
 	
-	PauseButton pauseButton;
-	SaveButton saveButton;
-	LoadButton loadButton;
-	ClearButton clearButton;
+	private JTextField radiusBox;
+	private JTextField massBox;
+	private JTextField velocityBox;
 	
-	JTextField radiusBox;
-	JTextField massBox;
-	JTextField velocityBox;
+	private JCheckBox toggleCollision;
+	private JCheckBox toggleAcceleration;
 	
-	JCheckBox toggleCollision;
-	JCheckBox toggleAcceleration;
+	private ClickListener clicker;
 	
-	ClickListener clicker;
-	
-	Toggler toggler;	
-	
+	/**
+	 * Builds and shows the window.
+	 *
+	 * @param list the particles to display and edit
+	 * @param toggler the simulation clock and settings
+	 */
 	public Viewer(ArrayList<Particle> list, Toggler toggler) {
-		this.list = list;
 		
 		//THIS IS FOR THE OUTSIDE BOX
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
@@ -39,8 +50,6 @@ public class Viewer extends JFrame
 		Dimension minSize = new Dimension(1200,800);					
 		this.setMinimumSize(minSize);
 		
-		
-		this.toggler = toggler;
 		
 		Panel particlePanel = new Panel(list); //this is what is shown	
 		
@@ -56,7 +65,6 @@ public class Viewer extends JFrame
 		
 				
 		//THIS IS FOR CUSTOMIZING THE PARTICLES
-		
 		radiusBox = new JTextField();
 		massBox = new JTextField();
 		velocityBox = new JTextField();
@@ -67,7 +75,6 @@ public class Viewer extends JFrame
 		   
 	   
 		//THIS IS FOR THE BUTTONS
-		
 		JPanel buttonPanel = new JPanel();
 		    
 		pauseButton = new PauseButton(toggler);
@@ -95,7 +102,7 @@ public class Viewer extends JFrame
 	    
 	    //THIS IS FOR ALLOWING COLLISIONS AND ACCELERATIONS
 	    
-	    //superclass for everything
+	    //superclass for everything is JComponent
 	    
 	    Dimension size = new Dimension(80, 30);
 	    
@@ -119,9 +126,7 @@ public class Viewer extends JFrame
 	    for(JComponent toggle : toggles) {
 	    	buttonPanel.add(toggle);
 	    }
-	    
-	    
-	    
+	        
 	    
 	    //THIS IS WHERE I ADD EVERYTHING TO THE PANEL SO IT CAN BE SEEN	    
 	    
@@ -133,9 +138,7 @@ public class Viewer extends JFrame
 	}
 	
 	
-	public void setList(ArrayList<Particle> list) {
-		this.list = list;
-	}
+
 	
 	
 

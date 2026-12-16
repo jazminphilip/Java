@@ -9,6 +9,14 @@ import javax.swing.JTextField;
 import simulation.Particle;
 import simulation.VectorObject;
 
+/**
+ * Creates particles from mouse input, using the values in the text boxes.
+ *
+ * <p><b>IS-A:</b> MouseListener
+ * <p><b>HAS-A:</b> ArrayList of many Particles, three JTextFields (mass, radius, velocity)
+ *
+ * @author Philip Jazmin
+ */
 public class ClickListener implements MouseListener
 {
 	private ArrayList<Particle> list;
@@ -21,10 +29,22 @@ public class ClickListener implements MouseListener
 	private JTextField radiusBox = null;
 	private JTextField velocityBox = null;
 	
+	/**
+	 * Creates the listener.
+	 *
+	 * @param list the list new particles are added to
+	 */
 	public ClickListener(ArrayList<Particle> list) {
 		this.list = list;
 	}
 	
+	/**
+	 * Connects the input boxes and gives each a placeholder label.
+	 *
+	 * @param massBox box for mass
+	 * @param radiusBox box for radius
+	 * @param velocityBox box for speed
+	 */
 	public void addBoxes(JTextField massBox, JTextField radiusBox, JTextField velocityBox) {
 		this.massBox = massBox;
 		new TextPrompt("Mass", massBox);
@@ -42,6 +62,11 @@ public class ClickListener implements MouseListener
 	int xTarget;
 	int yTarget;
 	
+	/**
+	 * Reads the text boxes. An invalid entry is reset to the last valid value.
+	 *
+	 * @param click the mouse event
+	 */
 	@Override
 	public void mouseClicked(MouseEvent click)
 	{		
@@ -70,6 +95,11 @@ public class ClickListener implements MouseListener
 		
 	}
 
+	/**
+	 * Records where the drag started.
+	 *
+	 * @param press the mouse event
+	 */
 	@Override
 	public void mousePressed(MouseEvent press)
 	{
@@ -77,6 +107,11 @@ public class ClickListener implements MouseListener
 		yInitial = press.getY();
 	}
 
+	/**
+	 * Adds a particle at the start point, moving in the drag direction.
+	 *
+	 * @param release the mouse event
+	 */
 	@Override
 	public void mouseReleased(MouseEvent release)
 	{
@@ -104,12 +139,22 @@ public class ClickListener implements MouseListener
 		
 	}
 
+	/**
+	 * Not used.
+	 *
+	 * @param e the mouse event
+	 */
 	@Override
 	public void mouseEntered(MouseEvent e)
 	{
 		
 	}
 
+	/**
+	 * Not used.
+	 *
+	 * @param e the mouse event
+	 */
 	@Override
 	public void mouseExited(MouseEvent e)
 	{
