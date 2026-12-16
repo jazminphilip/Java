@@ -35,16 +35,19 @@ public class AccelerationCalculator
 				p1.setAcceleration(new VectorObject());
 				for(Particle p2 : list) {
 					if(p1 != p2 && p1.getPosition() != p2.getPosition()) {
+					
 						
 						VectorObject force = getForce(p1,p2); //WHY IS THIS A PROBLEM!??!?!?! ohhhhh i forget to divide by mass
-						p1.setAcceleration(VectorObject.add(p1.getAcceleration(), force.scale(1 / p1.getMass())));					
+
+						p1.setAcceleration(VectorObject.add(p1.getAcceleration(), force.scale(1 / p1.getMass())));	
+														
 						
 						}
 					}
 				}
 			}
 		}
-	
+
 	/**
 	 * Calculates the pull on p1 from p2.
 	 *
@@ -52,18 +55,24 @@ public class AccelerationCalculator
 	 * @param p2 the particle pulling
 	 * @return the force vector pointing from p1 to p2
 	 */
-	public VectorObject getForce(Particle p1, Particle p2) {
+	public VectorObject getForce(Particle p1, Particle p2){
+		
+		VectorObject distance = new VectorObject(getDistanceVector(p1, p2));
+		if (distance.getx() == 0 && distance.gety() == 0) {
+			return new VectorObject(0, 0);   // if they are in the same spot, no change
+		}
 		
 		VectorObject direction = new VectorObject(getDistanceVector(p1, p2));
 		
 		double r = direction.getMagnitude();
+	
+			direction = direction.getUnit();
 		
-		direction = direction.getUnit();
+			double magnitude = p1.getMass() * p2.getMass() * gravitationalConstant / (r * r + 10);
 		
-		double magnitude = p1.getMass() * p2.getMass() * gravitationalConstant / (r * (r + 10));
-		
-		return direction.getUnit().scale(magnitude);
-	}
+			return direction.getUnit().scale(magnitude);
+		}
+	
 	
 	/**
 	 * Gets the vector from p1 to p2.

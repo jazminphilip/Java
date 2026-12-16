@@ -3,8 +3,6 @@ package simulation.buttons;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
-import javax.swing.JButton;
-
 import simulation.Toggler;
 
 /**
@@ -15,11 +13,10 @@ import simulation.Toggler;
  *
  * @author Philip Jazmin
  */
-public class PauseButton extends JButton
+public class PauseButton extends Button
 {
 	private Toggler toggler = null;
 	private PauseButton button = this;
-	private String buttonText = "Play";
 
 	/**
 	 * Creates the button, labeled Play.
@@ -27,11 +24,24 @@ public class PauseButton extends JButton
 	 * @param toggler the clock to pause and resume
 	 */
 	public PauseButton(Toggler toggler) {
-		super();
-		this.setText(buttonText);
+		super("Play");
 		this.addActionListener(new PauseListener());
 		this.toggler = toggler;
 	}
+	
+
+	@Override
+	/**
+	 * Changes the state of the simulation and also flips the text of button
+	 */
+	public void click()
+	{
+		toggler.toggleTimer();
+		
+		String nextName = (this.getText().equals("Pause")) ? "Play" : "Pause";
+		
+		button.setText(nextName);	
+		}
 	
 
 	/**
@@ -51,12 +61,7 @@ public class PauseButton extends JButton
 		@Override
 		public void actionPerformed(ActionEvent e)
 		{
-			toggler.toggleTimer();
-			
-			buttonText = (buttonText.equals("Pause")) ? "Play" : "Pause";
-			
-			button.setText(buttonText);
+			click();
 			}
 		}
-		
-	}
+}

@@ -2,8 +2,6 @@ package simulation.buttons;
 
 import java.util.ArrayList;
 
-import javax.swing.JButton;
-
 import simulation.Particle;
 
 import java.awt.event.ActionEvent;
@@ -16,11 +14,10 @@ import java.awt.event.ActionListener;
  *
  * @author Philip Jazmin
  */
-public class ClearButton extends JButton
+public class ClearButton extends Button
 {
 	
 	private ArrayList<Particle> list = null;
-	private String buttonText = "Clear";
 	
 	/**
 	 * Creates the button.
@@ -28,10 +25,17 @@ public class ClearButton extends JButton
 	 * @param list the particles it works on
 	 */
 	public ClearButton(ArrayList<Particle> list) {
+		super("Clear");
 		this.list = list;
-		this.setText(buttonText);
 		this.addActionListener(new ClearListener());
 	}
+	
+	@Override
+	public void click()
+	{
+		list.clear();
+		
+	}	
 	
 	/**
 	 * Handles clicks on the ClearButton.
@@ -48,7 +52,9 @@ public class ClearButton extends JButton
 		 */
 		@Override
 		public void actionPerformed(ActionEvent e) {
-			list.clear();			
+			click();			
 		}	
-	}	
+	}
+
+
 }

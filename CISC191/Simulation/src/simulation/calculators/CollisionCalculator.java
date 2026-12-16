@@ -143,7 +143,14 @@ public class CollisionCalculator
 		if(predictedLength.getMagnitude() < p1.getRadius() + p2.getRadius()) {
 			
 			VectorObject axis = VectorObject.add(p2current, p1current.scale(-1));
-			axis = axis.getUnit();
+			
+			if(axis.getMagnitude() == 0) {
+				
+				axis = new VectorObject(1, 0);
+			}
+			else {
+				axis = axis.getUnit();
+			}
 			
 			VectorObject v1i = p1.getVelocity().project(axis);
 			VectorObject v2i = p2.getVelocity().project(axis);
