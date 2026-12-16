@@ -3,7 +3,9 @@ package simulation.buttons;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.io.File;
+import java.io.FileNotFoundException;
 import java.util.ArrayList;
+import java.util.InputMismatchException;
 import java.util.Scanner;
 
 import javax.swing.JButton;
@@ -50,7 +52,7 @@ public class LoadButton extends JButton
 
 		/**
 		 * Replaces the current particles with those in the file. If reading fails,
-		 * the list is replaced with whatever was read before the error.
+		 * the list is unchanged.
 		 *
 		 * @param e the button click event
 		 */
@@ -100,15 +102,21 @@ public class LoadButton extends JButton
 					
 					newList.add(p);
 				}
+				//particles are kept in if load fails earlier
+				list.clear();
+				list.addAll(newList);
+			}
+			catch(FileNotFoundException e1) {
+				System.err.println("File Not Found");
+			}
+			catch(InputMismatchException e2) {
+				System.err.println("Error Fetching Particle Data");
 			}
 			catch (Exception exception) {
 				System.err.println("Error loading scenario");
 			}
 			
-			finally {
-				list.clear();
-				list.addAll(newList); //changes the references
-										//newList memory is reallocated
+			finally { 
 				if(scnr != null) {
 					scnr.close();
 				}

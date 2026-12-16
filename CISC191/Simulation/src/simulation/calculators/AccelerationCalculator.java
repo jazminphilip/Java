@@ -34,7 +34,7 @@ public class AccelerationCalculator
 			for(Particle p1 : list) {
 				p1.setAcceleration(new VectorObject());
 				for(Particle p2 : list) {
-					if(p1 != p2) {
+					if(p1 != p2 && p1.getPosition() != p2.getPosition()) {
 						
 						VectorObject force = getForce(p1,p2); //WHY IS THIS A PROBLEM!??!?!?! ohhhhh i forget to divide by mass
 						p1.setAcceleration(VectorObject.add(p1.getAcceleration(), force.scale(1 / p1.getMass())));					
