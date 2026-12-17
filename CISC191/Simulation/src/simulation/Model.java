@@ -42,7 +42,7 @@ public class Model implements ActionListener
 	public void updateState() {
 		if(toggler.isPaused() == false) {
 				accelerationCalculator.update(list, toggler.isAcceleratable());
-				collisionCalculator.update(list, toggler.isCollideable(), viewer.getHeight(), viewer.getWidth(), toggler.getFPS());
+				collisionCalculator.update(list, toggler.isCollideable(), toggler.isTrailable(), viewer.getHeight(), viewer.getWidth(), toggler.getFPS());
 		}
 		viewer.repaint();
 	}

@@ -1,3 +1,4 @@
+
 package simulation.calculators;
 
 
@@ -16,12 +17,11 @@ import simulation.VectorObject;
  */
 public class CollisionCalculator
 {
-
 	/**
 	 * Creates the calculator.
 	 */
 	public CollisionCalculator() {
-
+	
 	}
 	
 	/**
@@ -33,14 +33,15 @@ public class CollisionCalculator
 	 * @param w the window width
 	 * @param FPS frames per second, used to find the time step
 	 */
-	public void update(ArrayList<Particle> list, boolean b, int h, int w, double FPS) {
+	public void update(ArrayList<Particle> list, boolean collidable, boolean trailable, int h, int w, double FPS) {
+		
 		
 		double dt = 1000/FPS * .001; //THIS NEEDS TO BE PRETTY SMALL TO MAKE IT GOOD
 		for(Particle p : list) {
-			updateWallCollision(p, h, w, dt);
+			updateWallCollision(p, trailable, h, w, dt);
 		}
 		
-		if(b == true) {	
+		if(collidable == true) {	
 			for(Particle p1 : list) {
 				for(Particle p2 : list) {
 					if(p1 != p2) {
@@ -54,13 +55,13 @@ public class CollisionCalculator
 	
 	/**
 	 * Applies acceleration and velocity to a particle and bounces it off the walls.
-	 *
+	 *	Wall collisions will always happen regardless of if the button is toggled or not
 	 * @param p the particle to move
 	 * @param h the window height
 	 * @param w the window width
 	 * @param dt the time step in seconds
 	 */
-	public void updateWallCollision(Particle p, int h, int w, double dt) {
+	public void updateWallCollision(Particle p, boolean trailable, int h, int w, double dt) {
 
 		double Vx = p.getVelocity().getx();
 		double Vy = p.getVelocity().gety();
@@ -80,7 +81,7 @@ public class CollisionCalculator
 		double Sy = p.getPosition().gety() + Vy * dt;
 			
 		//RIGHT
-			double right = width - 3 * radius;
+			double right = width - radius;
 			if(Sx >= right && Vx > 0) {
 				double nextDistance = Sx - right;
 			
@@ -89,16 +90,16 @@ public class CollisionCalculator
 			}
 		
 		//LEFT
-			double left = 0;
+			double left = radius;
 			if(Sx <= left && Vx < 0) {
-				double nextDistance = Sx * -1; //strictly to left (is negative)
+				double nextDistance = left - Sx; //strictly to left (is negative)
 				Vx = Vx * -1;
 				Sx = left + nextDistance;
 			}
 
 		
 		//DOWN
-			double down = height - 3 * radius;
+			double down = height - 2 * radius;
 			if(Sy >= down && Vy > 0) {
 				double nextDistance = Sy - down;
 				Vy = Vy * -1;
@@ -107,13 +108,30 @@ public class CollisionCalculator
 		
 		
 		//UP
-			double up = 0;
+			double up = radius;
 			if(Sy <= up && Vy < 0) {
 				double nextDistance = up - Sy;
 				Vy = Vy * -1;
 				Sy = up + nextDistance;
 			}
 		
+			
+			//handles trails which are not collideable
+			if(trailable == true) {
+				p.addToQueue();
+				if(p.getQueueLength() > 10) {
+					p.removeLast();
+				}
+			}
+		
+			
+			if(trailable == false) {
+				p.clearTrails();
+			}
+			
+			System.out.println(p.getQueue());
+			
+			
 			p.setPosition(Sx, Sy);
 			p.setVelocity(Vx, Vy);
 		}

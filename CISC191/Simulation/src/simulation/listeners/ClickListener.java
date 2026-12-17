@@ -92,6 +92,7 @@ public class ClickListener implements MouseListener
 		
 		//THIS IS FOR PARTICLE CHANGES
 		//Exceptions in case that the input is actually a string instead
+		
 		try {
 			if(Double.parseDouble(massBox.getText()) <= 0){
 				throw new InvalidInput(massBox.getText());
@@ -102,8 +103,8 @@ public class ClickListener implements MouseListener
 			}
 			
 		}
-		catch(Exception e) {
-			
+		
+		catch(Exception e) {			
 			massBox.setText(mass.toString());
 		}
 		

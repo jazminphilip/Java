@@ -1,5 +1,8 @@
 package simulation;
 
+import java.util.LinkedList;
+import java.util.Queue;
+
 /**
  * One body in the simulation, with its motion, mass and size.
  *
@@ -14,6 +17,7 @@ public class Particle
 	private VectorObject velocity;
 	private VectorObject acceleration;
 	private boolean updateable = true;
+	private Queue<VectorObject> trail = new LinkedList();
 	
 	private double mass = 10;
 	private int radius = 10;
@@ -167,6 +171,26 @@ public class Particle
 		return updateable;
 	}	
 		
+	public void addToQueue() {
+		trail.add(new VectorObject(position));
+	}
+	
+	public int getQueueLength() {
+		return trail.size();
+	}
+	
+	public void removeLast() {
+		trail.remove();
+	}
+	
+	public void clearTrails() {
+		trail.clear();
+	}
+	
+	public Queue<VectorObject> getQueue() {
+		return trail;
+	}
+	
 	/**
 	 * Describes the particle. This format is what gets saved to the scenario file.
 	 *

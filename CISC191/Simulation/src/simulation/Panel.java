@@ -1,6 +1,10 @@
 package simulation;
 import java.awt.*;
+
+import java.util.Queue;
+
 import java.util.ArrayList;
+import java.util.LinkedList;
 
 import javax.swing.*;
 
@@ -12,7 +16,7 @@ import javax.swing.*;
  *
  * @author Philip Jazmin
  */
-public class Panel extends JPanel //paintComponent was used
+public class Panel extends JPanel//paintComponent was used
 {
 	private ArrayList<Particle> list;
 	
@@ -33,10 +37,17 @@ public class Panel extends JPanel //paintComponent was used
 	public void paintComponent(Graphics g) {
 		super.paintComponent(g);
 		g.setColor(Color.BLACK);
+		
 		for(int i = 0; i < list.size(); i++) {
 			Particle particle = list.get(i);
+			int radius = particle.getRadius();
 			VectorObject position = particle.getPosition();
-			g.drawOval((int) position.getx(), (int) position.gety(), 2 * particle.getRadius(), 2 * particle.getRadius());
+			
+			g.drawOval((int) position.getx() - radius, (int) position.gety() - radius, 2 * particle.getRadius(), 2 * particle.getRadius());
+				
+			for(VectorObject trailElement : particle.getQueue()) {
+				g.drawOval((int) trailElement.getx() - radius, (int) trailElement.gety() - radius, 2 * particle.getRadius(),2 * particle.getRadius());
+			}
 				//type cast to int to fit arguments
 				//multiply by two because its the semi major and semi minor axis of an oval no radii
 		}		

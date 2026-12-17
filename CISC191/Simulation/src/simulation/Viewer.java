@@ -33,6 +33,7 @@ public class Viewer extends JFrame
 	
 	private JCheckBox toggleCollision;
 	private JCheckBox toggleAcceleration;
+	private JCheckBox toggleTrails;
 	
 	private ClickListener clicker;
 	
@@ -91,13 +92,16 @@ public class Viewer extends JFrame
 	    
 	    toggleAcceleration = new JCheckBox("Enable Acceleration", true);
 	    toggleAcceleration.addActionListener(new AcclerationListener(toggler));
+	    
+	    toggleTrails = new JCheckBox("Enable Trails", true);
+	    toggleTrails.addActionListener(new TrailListener(toggler));
 	   	    
 	    buttonPanel.setLayout(new FlowLayout());
 	    buttonPanel.setOpaque(false);
 	    
 	    JComponent buttons[] = {pauseButton, saveButton, loadButton, clearButton};
 	    JComponent boxes[] = {massBox, radiusBox, velocityBox};
-	    JComponent toggles[] = {toggleCollision, toggleAcceleration};
+	    JComponent toggles[] = {toggleCollision, toggleAcceleration, toggleTrails};
 	    
 	    
 	    //THIS IS FOR ALLOWING COLLISIONS AND ACCELERATIONS

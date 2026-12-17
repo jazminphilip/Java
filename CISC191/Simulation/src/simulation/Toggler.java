@@ -20,6 +20,7 @@ public class Toggler extends Timer
 	private boolean isPaused = true;
 	private boolean allowCollisions = true;
 	private boolean allowAccelerations = true;
+	private boolean allowTrails = true;
 	
 	/**
 	 * Creates a paused timer that ticks every 10 milliseconds.
@@ -67,6 +68,14 @@ public class Toggler extends Timer
 		}
 	}
 	
+	public void toggleTrails() {
+		if(allowTrails == true) {
+			allowTrails = false;
+		}
+		else {
+			allowTrails = true;
+		}
+	}
 	/**
 	 * Checks whether the simulation is paused.
 	 *
@@ -92,6 +101,10 @@ public class Toggler extends Timer
 	 */
 	public boolean isAcceleratable() {
 		return allowAccelerations;
+	}
+	
+	public boolean isTrailable() {
+		return allowTrails;
 	}
 	
 	/**
