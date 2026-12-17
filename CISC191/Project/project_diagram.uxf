@@ -1,205 +1,559 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <diagram program="umlet" version="15.1.0">
-  <zoom_level>9</zoom_level>
+  <zoom_level>5</zoom_level>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>459</x>
-      <y>27</y>
-      <w>189</w>
-      <h>117</h>
-    </coordinates>
-    <panel_attributes>_Interface: Particle_
---
-position vector 
-velocity vector 
-acceleration vector 
---
-getPosition(): vector
-getVelocity(): vector
-getAcceleration(): vector
-
-
-</panel_attributes>
-    <additional_attributes/>
-  </element>
-  <element>
-    <id>UMLClass</id>
-    <coordinates>
-      <x>486</x>
-      <y>432</y>
-      <w>288</w>
-      <h>90</h>
-    </coordinates>
-    <panel_attributes>_Class: Engine_
---
-getNumberParticles(): int
-getFPS(): int
-pause(): void
-continue(): void
-
-</panel_attributes>
-    <additional_attributes/>
-  </element>
-  <element>
-    <id>UMLClass</id>
-    <coordinates>
-      <x>477</x>
-      <y>576</y>
-      <w>288</w>
-      <h>90</h>
-    </coordinates>
-    <panel_attributes>_Class: Viewer_
---
-main(): void
-updateFrame(): void
-viewVectors(): void
-viewTrails(): void
- </panel_attributes>
-    <additional_attributes/>
-  </element>
-  <element>
-    <id>Relation</id>
-    <coordinates>
-      <x>621</x>
-      <y>135</y>
-      <w>90</w>
-      <h>207</h>
-    </coordinates>
-    <panel_attributes>lt=&lt;.
-HAS MANY</panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;210.0</additional_attributes>
-  </element>
-  <element>
-    <id>UMLClass</id>
-    <coordinates>
-      <x>180</x>
-      <y>333</y>
-      <w>225</w>
-      <h>72</h>
-    </coordinates>
-    <panel_attributes>_Class: ParticleListener_
---
-actionPerformed(): void
-changePositionButton(): void
-changeVelocityButton(): void</panel_attributes>
-    <additional_attributes/>
-  </element>
-  <element>
-    <id>UMLClass</id>
-    <coordinates>
-      <x>72</x>
-      <y>432</y>
-      <w>153</w>
+      <x>605</x>
+      <y>250</y>
+      <w>105</w>
       <h>45</h>
     </coordinates>
-    <panel_attributes>_Interface: ActionListener_
--
-actionPerformed(): void
-</panel_attributes>
-    <additional_attributes/>
-  </element>
-  <element>
-    <id>Relation</id>
-    <coordinates>
-      <x>351</x>
-      <y>72</y>
-      <w>126</w>
-      <h>279</h>
-    </coordinates>
-    <panel_attributes>lt=&lt;.
-HAS A</panel_attributes>
-    <additional_attributes>10.0;290.0;10.0;10.0;120.0;10.0</additional_attributes>
-  </element>
-  <element>
-    <id>Relation</id>
-    <coordinates>
-      <x>540</x>
-      <y>513</y>
-      <w>63</w>
-      <h>81</h>
-    </coordinates>
-    <panel_attributes>lt=&lt;.
-HAS A</panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;70.0</additional_attributes>
-  </element>
-  <element>
-    <id>UMLClass</id>
-    <coordinates>
-      <x>180</x>
-      <y>504</y>
-      <w>225</w>
-      <h>45</h>
-    </coordinates>
-    <panel_attributes>_Class: CollisionListener_
+    <panel_attributes>_Class: Model_
 --
+getList(): ArrayList&lt;Particle&gt;
+updateState(): void
 actionPerformed(): void</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <id>Relation</id>
+    <id>UMLClass</id>
     <coordinates>
-      <x>396</x>
-      <y>90</y>
-      <w>90</w>
-      <h>468</h>
+      <x>545</x>
+      <y>170</y>
+      <w>120</w>
+      <h>45</h>
     </coordinates>
-    <panel_attributes>lt=&lt;.
-HAS A</panel_attributes>
-    <additional_attributes>10.0;500.0;40.0;500.0;40.0;10.0;70.0;10.0</additional_attributes>
+    <panel_attributes>_Class: AccelerationCalculator_
+--
+update(): void
+getForce(): VectorObject
+getDistanceVector(): VectorObject</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>670</x>
+      <y>170</y>
+      <w>120</w>
+      <h>45</h>
+    </coordinates>
+    <panel_attributes>_Class: CollisionClculatorr_
+--
+update(): void
+updateWallCollision(): void
+updateParticleCollision(): void
+</panel_attributes>
+    <additional_attributes/>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>639</x>
-      <y>54</y>
-      <w>90</w>
-      <h>36</h>
+      <x>605</x>
+      <y>210</y>
+      <w>60</w>
+      <h>50</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 HAS A</panel_attributes>
+    <additional_attributes>10.0;10.0;100.0;80.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>650</x>
+      <y>210</y>
+      <w>60</w>
+      <h>50</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+HAS A</panel_attributes>
+    <additional_attributes>100.0;10.0;10.0;80.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>605</x>
+      <y>330</y>
+      <w>105</w>
+      <h>35</h>
+    </coordinates>
+    <panel_attributes>_Class: Viewer_
+--
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>650</x>
+      <y>290</y>
+      <w>35</w>
+      <h>50</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+HAS A</panel_attributes>
+    <additional_attributes>10.0;80.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>495</x>
+      <y>380</y>
+      <w>105</w>
+      <h>10</h>
+    </coordinates>
+    <panel_attributes>_Class: PauseButton_
+--</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>495</x>
+      <y>430</y>
+      <w>105</w>
+      <h>10</h>
+    </coordinates>
+    <panel_attributes>_Class: SaveButton_
+--</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>495</x>
+      <y>480</y>
+      <w>105</w>
+      <h>10</h>
+    </coordinates>
+    <panel_attributes>_Class: LoadButton_
+--</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>495</x>
+      <y>525</y>
+      <w>105</w>
+      <h>10</h>
+    </coordinates>
+    <panel_attributes>_Class: ClearButton_
+--</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>740</x>
+      <y>375</y>
+      <w>105</w>
+      <h>30</h>
+    </coordinates>
+    <panel_attributes>_Class: JTextField_
+--
+This includes radius, mass, 
+and velocity boxes</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>740</x>
+      <y>410</y>
+      <w>105</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>_Class: JCheckBox_
+--
+This includes three instances 
+for collisions, accelerations, 
+and trails</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>595</x>
+      <y>360</y>
+      <w>45</w>
+      <h>180</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+</panel_attributes>
+    <additional_attributes>10.0;340.0;70.0;340.0;70.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>595</x>
+      <y>360</y>
+      <w>40</w>
+      <h>135</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+</panel_attributes>
+    <additional_attributes>10.0;250.0;60.0;250.0;60.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>595</x>
+      <y>360</y>
+      <w>55</w>
+      <h>85</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+HAS A</panel_attributes>
+    <additional_attributes>10.0;150.0;50.0;150.0;50.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>595</x>
+      <y>360</y>
+      <w>30</w>
+      <h>35</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+</panel_attributes>
+    <additional_attributes>10.0;50.0;40.0;50.0;40.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>390</x>
+      <y>340</y>
+      <w>105</w>
+      <h>25</h>
+    </coordinates>
+    <panel_attributes>_Abstract Class: Button_
+--
+click(): abstract void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>470</x>
+      <y>505</y>
+      <w>105</w>
+      <h>10</h>
+    </coordinates>
+    <panel_attributes>_Class: LoadListener_
+--</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>470</x>
+      <y>455</y>
+      <w>105</w>
+      <h>10</h>
+    </coordinates>
+    <panel_attributes>_Class: SaveListener_
+--</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>470</x>
+      <y>405</y>
+      <w>105</w>
+      <h>10</h>
+    </coordinates>
+    <panel_attributes>_Class: PauseListener_
+--</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>470</x>
+      <y>550</y>
+      <w>105</w>
+      <h>10</h>
+    </coordinates>
+    <panel_attributes>_Class: ClearListener_
+--</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>530</x>
+      <y>260</y>
+      <w>85</w>
+      <h>20</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+HAS A</panel_attributes>
+    <additional_attributes>10.0;20.0;130.0;20.0;110.0;20.0;150.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>430</x>
+      <y>225</y>
+      <w>105</w>
+      <h>90</h>
+    </coordinates>
+    <panel_attributes>_Class: Toggler_
+--
+toggleTimer(): void
+toggleCollision(): void
+toggleAccelerations(): void
+toggleTrails(): void
+
+isPaused(): boolean
+isCollideable(): boolean
+isAccelerateable(): boolean
+isTrailable(): boolean
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>705</x>
+      <y>335</y>
+      <w>50</w>
+      <h>20</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+HAS MANY</panel_attributes>
     <additional_attributes>80.0;20.0;10.0;20.0</additional_attributes>
   </element>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>711</x>
-      <y>18</y>
-      <w>279</w>
-      <h>90</h>
+      <x>745</x>
+      <y>255</y>
+      <w>105</w>
+      <h>110</h>
     </coordinates>
-    <panel_attributes>_Class: ResultantForceCalculator_
+    <panel_attributes>_Class: Particle_
 --
-changePosition(vector): vector
-changeVelocity(vector): vector
-changeAcceleration(vector): vector
-calculateResultantForce(many vectors): vector</panel_attributes>
+Set/Get
+position(): void/VectorObject
+velocity(): void/VectorObject
+acceleration(): void/VectorObject
+mass(): void/double
+radius(): void/int
+-
+addToQueue(): void
+getQueueLength(): void
+removeLast(): void
+clearTrails(): void
+getQueue(): Queue&lt;VetorObject&gt;</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>260</x>
+      <y>400</y>
+      <w>105</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>_Interface: LoadListener_
+--
+actionPerformed(): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>265</x>
+      <y>350</y>
+      <w>105</w>
+      <h>10</h>
+    </coordinates>
+    <panel_attributes>_Class: JButton_
+--</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>396</x>
-      <y>621</y>
-      <w>99</w>
-      <h>36</h>
+      <x>365</x>
+      <y>345</y>
+      <w>35</w>
+      <h>20</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;.
+IS A</panel_attributes>
+    <additional_attributes>10.0;20.0;50.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>695</x>
+      <y>360</y>
+      <w>55</w>
+      <h>45</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
-HAS A</panel_attributes>
-    <additional_attributes>10.0;20.0;90.0;20.0</additional_attributes>
+</panel_attributes>
+    <additional_attributes>90.0;70.0;10.0;70.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>690</x>
+      <y>360</y>
+      <w>60</w>
+      <h>85</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+</panel_attributes>
+    <additional_attributes>100.0;150.0;10.0;150.0;10.0;10.0</additional_attributes>
   </element>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>513</x>
-      <y>324</y>
-      <w>225</w>
-      <h>63</h>
+      <x>670</x>
+      <y>500</y>
+      <w>105</w>
+      <h>40</h>
     </coordinates>
-    <panel_attributes>_Class: ReloadEngine_
+    <panel_attributes>_Class: ClickListener_
 --
-saveFrame(): void
-loadFrame(): void
+addBoxes(): void
+mouseClicked(): void
+mousePressed(): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>645</x>
+      <y>360</y>
+      <w>35</w>
+      <h>170</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+HAS A</panel_attributes>
+    <additional_attributes>50.0;320.0;10.0;320.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>670</x>
+      <y>560</y>
+      <w>105</w>
+      <h>55</h>
+    </coordinates>
+    <panel_attributes>_Interface: MouseListener_
+--
+mouseClicked(): void
+mousePressed(): void
+muoseReleased(): void
+mopuseEntered(): void
+mouseExited(): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>720</x>
+      <y>535</y>
+      <w>25</w>
+      <h>35</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;.
+IS A</panel_attributes>
+    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>685</x>
+      <y>360</y>
+      <w>65</w>
+      <h>120</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+HAS A</panel_attributes>
+    <additional_attributes>110.0;220.0;10.0;220.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>740</x>
+      <y>455</y>
+      <w>105</w>
+      <h>25</h>
+    </coordinates>
+    <panel_attributes>_Class: Panel_
+--
+paintComponent(): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>840</x>
+      <y>455</y>
+      <w>40</w>
+      <h>20</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;.
+IS A</panel_attributes>
+    <additional_attributes>60.0;20.0;10.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>870</x>
+      <y>460</y>
+      <w>105</w>
+      <h>10</h>
+    </coordinates>
+    <panel_attributes>_Class: JPanel_
+--</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>845</x>
+      <y>315</y>
+      <w>60</w>
+      <h>20</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+HAS MANY</panel_attributes>
+    <additional_attributes>100.0;20.0;10.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>895</x>
+      <y>255</y>
+      <w>105</w>
+      <h>130</h>
+    </coordinates>
+    <panel_attributes>_Class: VectorObject_
+--
+add(): static VectorObject
+dot(): static double
+
+getx(): double
+gety(): double
+getMagnitude(): double
+getUnit(): VectorObject
+
+set(x,y): void
+setx(): void
+sety(): void
+
+scale(): VectorObject
+project(): VectorObject
 </panel_attributes>
     <additional_attributes/>
   </element>
@@ -207,86 +561,144 @@ loadFrame(): void
     <id>Relation</id>
     <coordinates>
       <x>540</x>
-      <y>378</y>
-      <w>63</w>
-      <h>72</h>
+      <y>435</y>
+      <w>35</w>
+      <h>30</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 HAS A</panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
-  </element>
-  <element>
-    <id>UMLClass</id>
-    <coordinates>
-      <x>180</x>
-      <y>594</y>
-      <w>225</w>
-      <h>72</h>
-    </coordinates>
-    <panel_attributes>_Class: DrawListener_
---
-drawObject(): void
-setPosition(): void
-setVelocity(): void</panel_attributes>
-    <additional_attributes/>
+    <additional_attributes>10.0;40.0;10.0;10.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>90</x>
-      <y>468</y>
-      <w>108</w>
-      <h>171</h>
+      <x>540</x>
+      <y>385</y>
+      <w>35</w>
+      <h>30</h>
     </coordinates>
-    <panel_attributes>lt=&lt;&lt;.</panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;170.0;100.0;170.0</additional_attributes>
+    <panel_attributes>lt=&lt;.
+HAS A</panel_attributes>
+    <additional_attributes>10.0;40.0;10.0;10.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>144</x>
+      <x>540</x>
+      <y>485</y>
+      <w>35</w>
+      <h>30</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+HAS A</panel_attributes>
+    <additional_attributes>10.0;40.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>540</x>
+      <y>530</y>
+      <w>35</w>
+      <h>30</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+HAS A</panel_attributes>
+    <additional_attributes>10.0;40.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>470</x>
       <y>360</y>
-      <w>54</w>
-      <h>90</h>
+      <w>35</w>
+      <h>35</h>
     </coordinates>
-    <panel_attributes>lt=&lt;&lt;.</panel_attributes>
-    <additional_attributes>10.0;80.0;10.0;10.0;40.0;10.0</additional_attributes>
+    <panel_attributes>lt=&lt;&lt;.
+IS A</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0;50.0;50.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>144</x>
-      <y>468</y>
-      <w>54</w>
-      <h>81</h>
+      <x>470</x>
+      <y>360</y>
+      <w>35</w>
+      <h>85</h>
     </coordinates>
-    <panel_attributes>lt=&lt;&lt;.</panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;70.0;40.0;70.0</additional_attributes>
-  </element>
-  <element>
-    <id>UMLClass</id>
-    <coordinates>
-      <x>459</x>
-      <y>189</y>
-      <w>144</w>
-      <h>63</h>
-    </coordinates>
-    <panel_attributes>_Class: Circle_
---
-radius: double
---
-getRadius(): double</panel_attributes>
-    <additional_attributes/>
+    <panel_attributes>lt=&lt;&lt;.
+</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;150.0;50.0;150.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>495</x>
-      <y>135</y>
-      <w>27</w>
-      <h>72</h>
+      <x>470</x>
+      <y>360</y>
+      <w>35</w>
+      <h>135</h>
     </coordinates>
-    <panel_attributes>lt=&lt;&lt;.</panel_attributes>
-    <additional_attributes>10.0;60.0;10.0;10.0</additional_attributes>
+    <panel_attributes>lt=&lt;&lt;.
+</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;250.0;50.0;250.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>470</x>
+      <y>360</y>
+      <w>35</w>
+      <h>180</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;.
+</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;340.0;50.0;340.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>360</x>
+      <y>400</y>
+      <w>120</w>
+      <h>20</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;.
+IS A</panel_attributes>
+    <additional_attributes>10.0;20.0;220.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>360</x>
+      <y>420</y>
+      <w>120</w>
+      <h>50</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;.
+IS A</panel_attributes>
+    <additional_attributes>10.0;10.0;70.0;10.0;70.0;80.0;220.0;80.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>360</x>
+      <y>435</y>
+      <w>120</w>
+      <h>85</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;.
+IS A</panel_attributes>
+    <additional_attributes>10.0;10.0;50.0;10.0;50.0;150.0;220.0;150.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>360</x>
+      <y>450</y>
+      <w>120</w>
+      <h>115</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;.
+IS A</panel_attributes>
+    <additional_attributes>10.0;10.0;30.0;10.0;30.0;210.0;220.0;210.0</additional_attributes>
   </element>
 </diagram>
