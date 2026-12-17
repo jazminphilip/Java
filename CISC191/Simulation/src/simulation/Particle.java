@@ -17,7 +17,8 @@ public class Particle
 	private VectorObject velocity;
 	private VectorObject acceleration;
 	private boolean updateable = true;
-	private Queue<VectorObject> trail = new LinkedList();
+	
+	private Queue<VectorObject> trail = new LinkedList<VectorObject>();
 	
 	private double mass = 10;
 	private int radius = 10;
@@ -171,22 +172,38 @@ public class Particle
 		return updateable;
 	}	
 		
+	/**
+	 * Adds current position vector to the trail queue
+	 */
 	public void addToQueue() {
 		trail.add(new VectorObject(position));
 	}
 	
+	/**
+	 * Returns the length of trail objects in queue
+	 * @return int length of queue
+	 */
 	public int getQueueLength() {
 		return trail.size();
 	}
 	
+	/**
+	 * Removes the oldest position object in the trail queue
+	 */
 	public void removeLast() {
 		trail.remove();
 	}
 	
+	/**
+	 * Clears all position objects in trail queue
+	 */
 	public void clearTrails() {
 		trail.clear();
 	}
-	
+	/**
+	 * Gets the trail queue
+	 * @return queue
+	 */
 	public Queue<VectorObject> getQueue() {
 		return trail;
 	}

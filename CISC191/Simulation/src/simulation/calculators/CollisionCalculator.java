@@ -127,10 +127,7 @@ public class CollisionCalculator
 			
 			if(trailable == false) {
 				p.clearTrails();
-			}
-			
-			System.out.println(p.getQueue());
-			
+			}			
 			
 			p.setPosition(Sx, Sy);
 			p.setVelocity(Vx, Vy);

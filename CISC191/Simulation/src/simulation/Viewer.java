@@ -15,7 +15,7 @@ import simulation.listeners.*;
  *
  * IS-A: JFrame
  * HAS-A: PauseButton, SaveButton, LoadButton,
- * ClearButton, three JTextFields, two JCheckBoxes, ClickListener
+ * ClearButton, three JTextFields, three JCheckBoxes, ClickListener
  *
  * @author Philip Jazmin
  */

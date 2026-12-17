@@ -9,7 +9,7 @@ import java.util.LinkedList;
 import javax.swing.*;
 
 /**
- * Draws the particles.
+ * Draws the particles and the trails.
  *
  * IS-A: JPanel
  * HAS-A: ArrayList of many Particles
@@ -38,6 +38,7 @@ public class Panel extends JPanel//paintComponent was used
 		super.paintComponent(g);
 		g.setColor(Color.BLACK);
 		
+		//this draws the particles
 		for(int i = 0; i < list.size(); i++) {
 			Particle particle = list.get(i);
 			int radius = particle.getRadius();
@@ -45,9 +46,10 @@ public class Panel extends JPanel//paintComponent was used
 			
 			g.drawOval((int) position.getx() - radius, (int) position.gety() - radius, 2 * particle.getRadius(), 2 * particle.getRadius());
 				
+			//this draws the trails
 			for(VectorObject trailElement : particle.getQueue()) {
-				g.drawOval((int) trailElement.getx() - radius, (int) trailElement.gety() - radius, 2 * particle.getRadius(),2 * particle.getRadius());
-			}
+				g.drawOval((int) trailElement.getx() - radius, (int) trailElement.gety() - radius, 2 * particle.getRadius(), 2 * particle.getRadius());
+				}
 				//type cast to int to fit arguments
 				//multiply by two because its the semi major and semi minor axis of an oval no radii
 		}		
